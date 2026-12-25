@@ -1,0 +1,21 @@
+{
+    "favicon": "client/custom/img/referval-icon.svg",
+    "faviconAlternate": "client/custom/img/referval-icon.ico",
+    "manifestIconList": [
+        {
+            "src": "client/custom/img/referval-icon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml"
+        },
+        {
+            "src": "client/custom/img/referval-icon-196.png",
+            "sizes": "196x196",
+            "type": "image/png"
+        },
+        {
+            "src": "client/custom/img/referval-icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
