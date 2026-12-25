@@ -1,0 +1,29 @@
+{
+    "fields": {
+        "name": "Nome",
+        "status": "Status",
+        "target": "Alvo",
+        "sentAt": "Data de Envio",
+        "attemptCount": "Tentativas",
+        "emailAddress": "Endereço de E-mail",
+        "massEmail": "E-mail em Massa",
+        "isTest": "É teste"
+    },
+    "links": {
+        "target": "Alvo",
+        "massEmail": "E-mail em Massa"
+    },
+    "options": {
+        "status": {
+            "Pending": "Pendente",
+            "Sent": "Enviado",
+            "Failed": "Falhou",
+            "Sending": "Enviando"
+        }
+    },
+    "presetFilters": {
+        "pending": "Pendente",
+        "sent": "Enviado",
+        "failed": "Falhou"
+    }
+}

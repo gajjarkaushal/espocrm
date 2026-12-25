@@ -1,0 +1,75 @@
+{
+    "fields": {
+        "dateFormat": "Datumnotatie",
+        "timeFormat": "Tijdnotatie",
+        "timeZone": "Tijdzone",
+        "weekStart": "Eerste dag van de Week",
+        "thousandSeparator": "Duizendtalscheidingsteken",
+        "decimalMark": "Decimaal scheidingsteken",
+        "defaultCurrency": "Standaardvaluta",
+        "currencyList": "Valutalijst",
+        "language": "Taal",
+        "exportDelimiter": "Scheidingsteken export",
+        "receiveAssignmentEmailNotifications": "Ontvang bevestiging toewijzingen per e-mail",
+        "receiveMentionEmailNotifications": "E-mailmeldingen over vermeldingen in berichten",
+        "receiveStreamEmailNotifications": "E-mailberichten over berichten en statusupdates",
+        "assignmentNotificationsIgnoreEntityTypeList": "Kennisgevingen van toewijzing in de applicatie",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "Kennisgevingen van e-mailtoewijzingen",
+        "reactionNotifications": "In-app meldingen over reacties",
+        "reactionNotificationsNotFollowed": "Meldingen over reacties op niet-gevolgde records",
+        "notificationGrouping": "Meldingen groeperen",
+        "notificationSound": "Meldingsgeluid",
+        "autoFollowEntityTypeList": "Auto-Follow",
+        "signature": "E-mailhandtekening",
+        "dashboardTabList": "Tabbladenlijst",
+        "tabList": "Tabbladenlijst",
+        "defaultReminders": "Standaardherinneringen",
+        "defaultRemindersTask": "Standaardherinneringen voor taken",
+        "theme": "Thema",
+        "pageContentWidth": "Breedte inhoud",
+        "useCustomTabList": "Eigen tabbladenlijst",
+        "addCustomTabs": "Aangepaste Tabs toevoegen",
+        "emailReplyToAllByDefault": "Standaard e-mail beantwoorden",
+        "dashboardLayout": "Dashboardlay-out",
+        "dashboardLocked": "Dashboard vergrendelen",
+        "emailReplyForceHtml": "E-mailantwoord in HTML",
+        "doNotFillAssignedUserIfNotRequired": "Vul de toegewezen gebruiker niet vooraf in bij het maken van een record",
+        "followEntityOnStreamPost": "Record automatisch volgen na plaatsing in Stream",
+        "followCreatedEntities": "Aangemaakte records automatisch volgen",
+        "followCreatedEntityTypeList": "Aangemaakte records van specifieke entiteitstypen automatisch volgen",
+        "followAsCollaborator": "Automatisch volgen wanneer toegevoegd als medewerker",
+        "emailUseExternalClient": "Gebruik een externe e-mailclient",
+        "textSearchStoringDisabled": "Tekstfilter opslaan uitschakelen",
+        "calendarSlotDuration": "Kalenderduur",
+        "calendarScrollHour": "Kalender blader naar uur"
+    },
+    "options": {
+        "weekStart": {
+            "0": "Zondag",
+            "1": "Maandag"
+        },
+        "pageContentWidth": {
+            "": "Normaal",
+            "Wide": "Breed"
+        }
+    },
+    "labels": {
+        "Notifications": "Meldingen",
+        "User Interface": "Gebruikersinterface",
+        "Misc": "Overig",
+        "Locale": "Landinstellingen",
+        "Reset Dashboard to Default": "Dashboard instellen op standaard"
+    },
+    "tooltips": {
+        "addCustomTabs": "Als deze optie is aangevinkt, worden aangepaste tabbladen toegevoegd aan de standaardtabbladen. Anders worden aangepaste tabbladen gebruikt in plaats van de standaardtabbladen.",
+        "autoFollowEntityTypeList": "De gebruiker zal automatisch alle nieuwe records van de geselecteerde entiteittypes volgen, zal informatie in de stream zien en zal meldingen ontvangen.",
+        "doNotFillAssignedUserIfNotRequired": "Bij het aanmaken van een record toegewezen gebruiker zal de gebruiker niet worden ingevuld met een eigen gebruikersnaam, tenzij het veld verplicht is.",
+        "followCreatedEntities": "Bij het aanmaken van nieuwe records worden deze automatisch gevolgd, zelfs als ze aan een andere gebruiker worden toegewezen.",
+        "followCreatedEntityTypeList": "Wanneer nieuwe records van geselecteerde entiteittypes worden aanmaakt, worden deze automatisch gevolgd zelfs als ze aan een andere gebruiker worden toegewezen."
+    },
+    "tabFields": {
+        "label": "Label",
+        "iconClass": "Icoon",
+        "color": "Kleur"
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "fields": {
+        "name": "Nome",
+        "parent": "Relação",
+        "status": "Status",
+        "dateStart": "Data de Início",
+        "dateEnd": "Data de Vencimento",
+        "dateStartDate": "Data de Início (dia todo)",
+        "dateEndDate": "Data Final (dia todo)",
+        "priority": "Prioridade",
+        "description": "Descrição",
+        "isOverdue": "Atrasada",
+        "account": "Conta",
+        "dateCompleted": "Data de conclusão",
+        "attachments": "Anexos",
+        "reminders": "Lembretes",
+        "contact": "Contato",
+        "originalEmail": "E-mail original"
+    },
+    "links": {
+        "attachments": "Anexos",
+        "account": "Conta",
+        "contact": "Contato",
+        "email": "E-mail"
+    },
+    "options": {
+        "status": {
+            "Not Started": "Não Iniciada",
+            "Started": "Iniciada",
+            "Completed": "Completa",
+            "Canceled": "Cancelada",
+            "Deferred": "Adiada"
+        },
+        "priority": {
+            "Low": "Baixa",
+            "Normal": "Normal",
+            "High": "Alta",
+            "Urgent": "Urgente"
+        }
+    },
+    "labels": {
+        "Create Task": "Criar Tarefa",
+        "Complete": "Concluída",
+        "overdue": "atrasado"
+    },
+    "presetFilters": {
+        "actual": "Aberto",
+        "completed": "Completa",
+        "deferred": "Adiada",
+        "todays": "Hoje",
+        "overdue": "Atrasada"
+    },
+    "nameOptions": {
+        "replyToEmail": "Responder ao e-mail"
+    }
+}

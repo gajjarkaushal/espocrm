@@ -1,0 +1,10 @@
+{
+    "fields": {
+        "acceptanceStatus": "Estado de aceitação",
+        "acceptanceStatusMeetings": "Estado de Aceitação (Reuniões)",
+        "acceptanceStatusCalls": "Estado de Aceitação (Chamadas)"
+    },
+    "links": {
+        "targetLists": "Públicos Alvo"
+    }
+}

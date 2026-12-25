@@ -1,0 +1,31 @@
+{
+    "fields": {
+        "exportAllFields": "Exportar todos os campos",
+        "fieldList": "Lista de campos",
+        "format": "Formatação",
+        "status": "Estado",
+        "xlsxLite": "Leve",
+        "xlsxRecordLinks": "Links dos registos",
+        "xlsxTitle": "Título"
+    },
+    "options": {
+        "format": {
+            "csv": "CSV",
+            "xlsx": "XLSX (excel)"
+        },
+        "status": {
+            "Pending": "Pendente",
+            "Running": "Correndo",
+            "Success": "Sucesso",
+            "Failed": "Falhou"
+        }
+    },
+    "tooltips": {
+        "xlsxLite": "Consome muito menos memória. Recomendado se for exportado um grande número de registos.",
+        "xlsxTitle": "Imprime um título e a data atual no cabeçalho."
+    },
+    "messages": {
+        "exportProcessed": "A exportação foi processada. Baixe o [ficheiro]({url})",
+        "infoText": "A exportação está a ser processada. Pode demorar a terminar. Fechar esta caixa de diálogo não vai afetar o processo."
+    }
+}

@@ -1,0 +1,40 @@
+{
+    "fields": {
+        "from": "De",
+        "to": "Para",
+        "subject": "Asunto",
+        "bodyContains": "Contenido del Cuerpo",
+        "bodyContainsAll": "El cuerpo contiene todo",
+        "action": "Acción",
+        "isGlobal": "Es Global",
+        "emailFolder": "Carpeta",
+        "groupEmailFolder": "Carpeta de correo grupal",
+        "markAsRead": "Marcar como leído",
+        "skipNotification": "Omitir notificación"
+    },
+    "links": {
+        "emailFolder": "Carpeta",
+        "groupEmailFolder": "Carpeta de correo grupal"
+    },
+    "labels": {
+        "Create EmailFilter": "Crear Filtro de Correo",
+        "Emails": "Correos"
+    },
+    "options": {
+        "action": {
+            "None": "Ninguno",
+            "Skip": "Ignorar",
+            "Move to Folder": "Poner en la Carpeta",
+            "Move to Group Folder": "Poner en carpeta de grupo"
+        }
+    },
+    "tooltips": {
+        "name": "Indique un nombre descriptivo del filtro.",
+        "subject": "Use un comodín (`*`): \n\n * `texto*` – inicia con texto\n * `*texto*` – contiene texto\n * `*texto` – termina con texto",
+        "bodyContains": "El cuerpo del correo contiene alguna de las palabras o frases especificadas.",
+        "bodyContainsAll": "El cuerpo del correo contiene todas las palabras o frases especificadas.",
+        "from": "Se filtrarán los correos enviados desde la dirección especificada. Dejar en blanco si no es necesario. Puede usar un comodín (`*`).",
+        "to": "Se filtrarán los correos enviados a la dirección especificada. Dejar en blanco si no es necesario. Puede usar un comodín (`*`).",
+        "isGlobal": "Aplicar este filtro a todos los correos entrantes del sistema."
+    }
+}

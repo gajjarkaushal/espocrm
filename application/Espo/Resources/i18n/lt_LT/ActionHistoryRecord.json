@@ -1,0 +1,30 @@
+{
+    "fields": {
+        "user": "Vartotojas",
+        "action": "Veiksmas",
+        "createdAt": "Data",
+        "userType": "Naudotojo tipas",
+        "target": "Tikslas",
+        "targetType": "Adresatų tipas",
+        "authToken": "Autentifikavimo žetonas",
+        "ipAddress": "IP Adresss",
+        "authLogRecord": "Auth žurnalo įrašas"
+    },
+    "links": {
+        "authToken": "Autentikavimo žymė",
+        "authLogRecord": "Auth žurnalo įrašas",
+        "user": "Vartotojas",
+        "target": "Tikslas"
+    },
+    "presetFilters": {
+        "onlyMy": "Tik mano"
+    },
+    "options": {
+        "action": {
+            "read": "Skaityti",
+            "update": "Atnaujinti",
+            "delete": "Ištrinti",
+            "create": "Sukurti"
+        }
+    }
+}

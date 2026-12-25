@@ -1,0 +1,73 @@
+{
+    "labels": {
+        "Converted To": "Convertit în",
+        "Create Lead": "Creează lead",
+        "Convert": "Convertește",
+        "convert": "convertește"
+    },
+    "fields": {
+        "name": "Nume",
+        "emailAddress": "Email",
+        "title": "Funcție",
+        "website": "Site web",
+        "phoneNumber": "Telefon",
+        "accountName": "Numele contului",
+        "doNotCall": "Nu sunați",
+        "address": "Adresă",
+        "status": "Stare",
+        "source": "Sursă",
+        "opportunityAmount": "Valoarea oportunității",
+        "opportunityAmountConverted": "Valoarea oportunității (convertită)",
+        "description": "Descriere",
+        "createdAccount": "Cont",
+        "createdContact": "Contact",
+        "createdOpportunity": "Oportunitate",
+        "convertedAt": "Convertit la",
+        "campaign": "Campanie",
+        "targetLists": "Liste de ținte",
+        "targetList": "Listă de ținte",
+        "industry": "Industrie",
+        "acceptanceStatus": "Stare de acceptare",
+        "opportunityAmountCurrency": "Moneda valorii oportunității",
+        "acceptanceStatusMeetings": "Stare de acceptare (întâlniri)",
+        "acceptanceStatusCalls": "Stare de acceptare (apeluri)",
+        "originalEmail": "Email original",
+        "pipeline": "Pipeline"
+    },
+    "links": {
+        "targetLists": "Liste de ținte",
+        "campaignLogRecords": "Jurnal campanie",
+        "campaign": "Campanie",
+        "createdAccount": "Cont",
+        "createdContact": "Contact",
+        "createdOpportunity": "Oportunitate",
+        "cases": "Cazuri",
+        "documents": "Documente",
+        "pipeline": "Pipeline"
+    },
+    "options": {
+        "status": {
+            "New": "Nou",
+            "Assigned": "Alocat",
+            "In Process": "În desfășurare",
+            "Converted": "Convertit",
+            "Recycled": "Reciclat",
+            "Dead": "Pierdut"
+        },
+        "source": {
+            "Call": "Apel",
+            "Email": "Email",
+            "Existing Customer": "Client existent",
+            "Partner": "Partener",
+            "Public Relations": "Relații publice",
+            "Web Site": "Site web",
+            "Campaign": "Campanie",
+            "Other": "Altele"
+        }
+    },
+    "presetFilters": {
+        "active": "Active",
+        "actual": "Deschise",
+        "converted": "Convertite"
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "labels": {
+        "Create PipelineStage": "Fase aanmaken"
+    },
+    "fields": {
+        "order": "Volgorde",
+        "pipeline": "Pijplijn",
+        "mappedStatus": "Status in kaart gebracht"
+    },
+    "links": {
+        "pipeline": "Pijplijn"
+    }
+}

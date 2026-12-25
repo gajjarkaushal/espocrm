@@ -1,0 +1,28 @@
+{
+    "massActions": {
+        "delete": {
+            "allowed": true,
+            "implementationClassName": "Espo\\Classes\\MassAction\\Team\\MassDelete"
+        }
+    },
+    "duplicateWhereBuilderClassName": "Espo\\Classes\\DuplicateWhereBuilders\\General",
+    "beforeDeleteHookClassNameList": [
+        "Espo\\Classes\\RecordHooks\\Team\\BeforeDeleteCheck"
+    ],
+    "afterDeleteHookClassNameList": [
+        "Espo\\Classes\\RecordHooks\\Team\\ClearCacheAfterDelete"
+    ],
+    "afterUpdateHookClassNameList": [
+        "Espo\\Classes\\RecordHooks\\Team\\AfterUpdate"
+    ],
+    "beforeLinkHookClassNameList": [
+        "Espo\\Classes\\RecordHooks\\Team\\BeforeLinkUserCheck"
+    ],
+    "afterLinkHookClassNameList": [
+        "Espo\\Classes\\RecordHooks\\Team\\ClearCacheAfterLink"
+    ],
+    "afterUnlinkHookClassNameList": [
+        "Espo\\Classes\\RecordHooks\\Team\\ClearCacheAfterUnlink",
+        "Espo\\Classes\\RecordHooks\\Team\\UnsetUserDefaultTeam"
+    ]
+}

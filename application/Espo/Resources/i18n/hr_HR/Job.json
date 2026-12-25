@@ -1,0 +1,18 @@
+{
+    "fields": {
+        "executeTime": "Izvrši u",
+        "attempts": "Preostali pokušaji",
+        "failedAttempts": "Neuspjelih pokušaja",
+        "scheduledJob": "Zakazane radnje",
+        "scheduledJobJob": "Naziv zakazane radnje",
+        "data": "Podaci"
+    },
+    "options": {
+        "status": {
+            "Pending": "Čeka",
+            "Success": "Uspješno",
+            "Running": "Izvršavanje",
+            "Failed": "Neuspješno"
+        }
+    }
+}

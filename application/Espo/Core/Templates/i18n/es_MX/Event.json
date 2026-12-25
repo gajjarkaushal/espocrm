@@ -1,0 +1,39 @@
+{
+    "fields": {
+        "parent": "Padre",
+        "dateStart": "Fecha de Inicio",
+        "dateEnd": "Fecha final",
+        "duration": "Duración",
+        "status": "Estatus",
+        "reminders": "Recordatorios",
+        "dateStartDate": "Fecha de Inicio (todo el día)",
+        "dateEndDate": "Fecha de fin (todo el día)",
+        "isAllDay": "Es todo el día"
+    },
+    "links": {
+        "parent": "Padre"
+    },
+    "options": {
+        "status": {
+            "Planned": "Planeado",
+            "Held": "Realizado",
+            "Not Held": "No Realizado"
+        }
+    },
+    "labels": {
+        "Create {entityType}": "Crear {entityTypeTranslated}",
+        "Schedule {entityType}": "Agendar {entityTypeTranslated}",
+        "Log {entityType}": "Registrar {entityTypeTranslated}",
+        "Set Held": "Marcar como Realizado",
+        "Set Not Held": "Marcar como No Realizado"
+    },
+    "massActions": {
+        "setHeld": "Marcar como Realizado",
+        "setNotHeld": "Marcar como No Realizado"
+    },
+    "presetFilters": {
+        "planned": "Planeado",
+        "held": "Realizado",
+        "todays": "Hoy"
+    }
+}

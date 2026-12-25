@@ -1,0 +1,8 @@
+{
+    "labels": {
+        "Connect": "Spojenie",
+        "Disconnect": "Odpojiť",
+        "Disconnected": "Odpojené",
+        "Connected": "Spojené"
+    }
+}

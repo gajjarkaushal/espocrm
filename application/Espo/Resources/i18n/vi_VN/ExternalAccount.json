@@ -1,0 +1,8 @@
+{
+    "labels": {
+        "Connect": "Kết nối",
+        "Disconnect": "Ngắt kết nối",
+        "Disconnected": "Đã ngắt kết nối",
+        "Connected": "Đã kết nối"
+    }
+}

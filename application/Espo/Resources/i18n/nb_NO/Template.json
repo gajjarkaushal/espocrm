@@ -1,0 +1,51 @@
+{
+    "fields": {
+        "name": "Navn",
+        "body": "Brødtekst",
+        "entityType": "Enhetstype",
+        "header": "Overskrift",
+        "leftMargin": "Venstremarg",
+        "topMargin": "Toppmarg",
+        "rightMargin": "Høyremarg",
+        "bottomMargin": "Bunnmarg",
+        "printFooter": "Skriv ut footer",
+        "printHeader": "Skrivehode",
+        "footerPosition": "Footer-posisjon",
+        "headerPosition": "Overskrift Posisjon",
+        "variables": "Tiljengelige Stedfortredere",
+        "pageOrientation": "Sideorientering",
+        "pageFormat": "Papirformat",
+        "pageWidth": "Sidebredde (mm)",
+        "pageHeight": "Sidehøyde (mm)",
+        "fontFace": "Skrifttype",
+        "title": "Tittel",
+        "style": "Stil",
+        "filename": "Filnavn"
+    },
+    "labels": {
+        "Create Template": "Opprett mal"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiv",
+            "Inactive": "Inaktiv"
+        },
+        "pageOrientation": {
+            "Portrait": "Portrett",
+            "Landscape": "Liggende"
+        },
+        "pageFormat": {
+            "Custom": "Tilpasset"
+        },
+        "placeholders": {
+            "pagebreak": "Sideskift",
+            "today": "I dag (dato)",
+            "now": "Nå (dato-tid)"
+        }
+    },
+    "tooltips": {
+        "filename": "Et valgfritt filnavn. Enhetens attributter kan brukes som plassholdere.\n\nEkstra plassholder:\n- `{{today}}`\n\nEksempel:\n`Document_{{today}}_{{name}}`",
+        "footer": "Bruk {pageNumber} for å skrive ut sidenummer",
+        "variables": "Kopier og lim inn nødvendig plassholder i topptekst, brødtekst eller bunntekst."
+    }
+}

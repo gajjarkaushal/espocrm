@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "name": "Ім'я",
+        "roles": "Ролі",
+        "layoutSet": "Набір макетів",
+        "workingTimeCalendar": "Календар робочого часу",
+        "positionList": "Список посад",
+        "userRole": "Роль користувача"
+    },
+    "links": {
+        "users": "Користувачі",
+        "notes": "Нотатки",
+        "roles": "Ролі",
+        "layoutSet": "Набір макетів",
+        "workingTimeCalendar": "Календар робочого часу",
+        "inboundEmails": "Групові поштові скриньки",
+        "groupEmailFolders": "Групові папки ел. пошти"
+    },
+    "tooltips": {
+        "workingTimeCalendar": "Календар буде застосовано до користувачів, для яких цю команду встановлено як команду за умовчанням."
+    },
+    "labels": {
+        "Create Team": "Створити команду"
+    }
+}

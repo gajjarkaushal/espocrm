@@ -1,0 +1,58 @@
+{
+    "fields": {
+        "name": "Nume",
+        "status": "Stare",
+        "storeSentEmails": "Stochează emailurile trimise",
+        "startAt": "Data de început",
+        "fromAddress": "Adresă expeditor",
+        "fromName": "Nume expeditor",
+        "replyToAddress": "Adresă pentru răspuns",
+        "replyToName": "Nume pentru răspuns",
+        "campaign": "Campanie",
+        "emailTemplate": "Șablon de email",
+        "inboundEmail": "Cont de email",
+        "targetLists": "Liste de ținte",
+        "excludingTargetLists": "Liste de ținte excluse",
+        "optOutEntirely": "Dezabonare completă",
+        "smtpAccount": "Cont SMTP"
+    },
+    "links": {
+        "targetLists": "Liste de ținte",
+        "excludingTargetLists": "Liste de ținte excluse",
+        "queueItems": "Elemente din coadă",
+        "campaign": "Campanie",
+        "emailTemplate": "Șablon de email",
+        "inboundEmail": "Cont de email"
+    },
+    "options": {
+        "status": {
+            "Draft": "Schiță",
+            "Pending": "În așteptare",
+            "In Process": "În desfășurare",
+            "Complete": "Finalizat",
+            "Canceled": "Anulat",
+            "Failed": "Eșuat"
+        }
+    },
+    "labels": {
+        "Create MassEmail": "Creează email în masă",
+        "Send Test": "Trimite test",
+        "System SMTP": "SMTP de sistem",
+        "system": "sistem",
+        "group": "grup"
+    },
+    "messages": {
+        "selectAtLeastOneTarget": "Selectați cel puțin o țintă.",
+        "testSent": "Emailurile de test ar trebui să fie trimise"
+    },
+    "tooltips": {
+        "optOutEntirely": "Adresele de email ale destinatarilor care s-au dezabonat vor fi marcate ca dezabonate și nu vor mai primi emailuri în masă.",
+        "targetLists": "Țintele care trebuie să primească mesaje.",
+        "excludingTargetLists": "Țintele care nu trebuie să primească mesaje.",
+        "storeSentEmails": "Emailurile vor fi stocate în CRM."
+    },
+    "presetFilters": {
+        "actual": "Active",
+        "complete": "Finalizate"
+    }
+}

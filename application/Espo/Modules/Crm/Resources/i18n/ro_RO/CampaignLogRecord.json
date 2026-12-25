@@ -1,0 +1,44 @@
+{
+    "fields": {
+        "action": "Acțiune",
+        "actionDate": "Dată",
+        "data": "Date",
+        "campaign": "Campanie",
+        "parent": "Țintă",
+        "object": "Obiect",
+        "application": "Aplicație",
+        "queueItem": "Element din coadă",
+        "stringData": "Date (șir)",
+        "stringAdditionalData": "Date suplimentare (șir)",
+        "isTest": "Test"
+    },
+    "links": {
+        "queueItem": "Element din coadă",
+        "parent": "Părinte",
+        "object": "Obiect",
+        "campaign": "Campanie"
+    },
+    "options": {
+        "action": {
+            "Sent": "Trimis",
+            "Opened": "Deschis",
+            "Opted Out": "Dezabonat",
+            "Bounced": "Nelivrat",
+            "Clicked": "Accesat",
+            "Lead Created": "Lead creat",
+            "Opted In": "Abonat"
+        }
+    },
+    "labels": {
+        "All": "Toate"
+    },
+    "presetFilters": {
+        "sent": "Trimise",
+        "opened": "Deschise",
+        "optedOut": "Dezabonări",
+        "optedIn": "Abonări",
+        "bounced": "Nelivrate",
+        "clicked": "Accesate",
+        "leadCreated": "Leaduri create"
+    }
+}

@@ -1,0 +1,90 @@
+{
+    "fields": {
+        "name": "Nume",
+        "description": "Descriere",
+        "status": "Stare",
+        "type": "Tip",
+        "startDate": "Data de început",
+        "endDate": "Data de încheiere",
+        "targetLists": "Liste de ținte",
+        "excludingTargetLists": "Liste de ținte excluse",
+        "sentCount": "Trimis",
+        "openedCount": "Deschis",
+        "clickedCount": "Accesat",
+        "optedOutCount": "Dezabonat",
+        "bouncedCount": "Nelivrat",
+        "optedInCount": "Abonat",
+        "hardBouncedCount": "Nelivrat (permanent)",
+        "softBouncedCount": "Nelivrat (temporar)",
+        "leadCreatedCount": "Leaduri create",
+        "revenue": "Venituri",
+        "revenueConverted": "Venituri (convertite)",
+        "budget": "Buget",
+        "budgetConverted": "Buget (convertit)",
+        "budgetCurrency": "Moneda bugetului",
+        "contactsTemplate": "Șablon pentru contacte",
+        "leadsTemplate": "Șablon pentru leaduri",
+        "accountsTemplate": "Șablon pentru conturi",
+        "usersTemplate": "Șablon pentru utilizatori",
+        "mailMergeOnlyWithAddress": "Omite înregistrările fără adresă completată"
+    },
+    "links": {
+        "targetLists": "Liste de ținte",
+        "excludingTargetLists": "Liste de ținte excluse",
+        "accounts": "Conturi",
+        "contacts": "Contacte",
+        "leads": "Leaduri",
+        "opportunities": "Oportunități",
+        "campaignLogRecords": "Jurnal",
+        "massEmails": "Emailuri în masă",
+        "trackingUrls": "URL-uri de urmărire",
+        "contactsTemplate": "Șablon pentru contacte",
+        "leadsTemplate": "Șablon pentru leaduri",
+        "accountsTemplate": "Șablon pentru conturi",
+        "usersTemplate": "Șablon pentru utilizatori"
+    },
+    "options": {
+        "type": {
+            "Email": "Email",
+            "Informational Email": "Email informativ",
+            "Web": "Web",
+            "Television": "Televiziune",
+            "Radio": "Radio",
+            "Newsletter": "Buletin informativ",
+            "Mail": "Poștă"
+        },
+        "status": {
+            "Planning": "Planificare",
+            "Active": "Activ",
+            "Inactive": "Inactiv",
+            "Complete": "Finalizat"
+        }
+    },
+    "labels": {
+        "Create Campaign": "Creează campanie",
+        "Target Lists": "Liste de ținte",
+        "Statistics": "Statistici",
+        "hard": "permanent",
+        "soft": "temporar",
+        "Unsubscribe": "Dezabonare",
+        "Mass Emails": "Emailuri în masă",
+        "Email Templates": "Șabloane de email",
+        "Unsubscribe again": "Dezabonare din nou",
+        "Subscribe again": "Abonare din nou",
+        "Create Target List": "Creează listă de ținte",
+        "Mail Merge": "Îmbinare corespondență",
+        "Generate Mail Merge PDF": "Generează PDF pentru îmbinarea corespondenței"
+    },
+    "presetFilters": {
+        "active": "Active"
+    },
+    "messages": {
+        "cannotChangeType": "Tipul nu poate fi schimbat.",
+        "unsubscribed": "V-ați dezabonat de la lista noastră de corespondență.",
+        "subscribedAgain": "Sunteți din nou abonat."
+    },
+    "tooltips": {
+        "targetLists": "Țintele care trebuie să primească mesaje.",
+        "excludingTargetLists": "Țintele care nu trebuie să primească mesaje."
+    }
+}

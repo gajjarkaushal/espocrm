@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "name": "Nome",
+        "version": "Versão",
+        "description": "Descrição",
+        "isInstalled": "Instalado",
+        "checkVersionUrl": "URL para verificar novas versões"
+    },
+    "labels": {
+        "Uninstall": "Desinstalar",
+        "Install": "Instalar"
+    },
+    "messages": {
+        "uninstalled": "A extensão {name} foi desinstalada",
+        "fileExceedsMaxUploadSize": "O tamanho do ficheiro excede o tamanho máximo de carregamento {maxSize}. Considere aumentar o `post_max_size` ou instalar a extensão através da CLI."
+    }
+}

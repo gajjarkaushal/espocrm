@@ -1,0 +1,45 @@
+{
+    "fields": {
+        "name": "Nome",
+        "logo": "Logo",
+        "companyLogo": "Logo",
+        "url": "URL",
+        "portalRoles": "Funções",
+        "isActive": "Está Ativo",
+        "isDefault": "É padrão",
+        "tabList": "Lista de Abas",
+        "applicationName": "Nome da aplicação",
+        "quickCreateList": "Lista de Criação Rápida",
+        "theme": "Tema",
+        "language": "Idioma",
+        "dashboardLayout": "Layout do Dashboard",
+        "dateFormat": "Formato de data",
+        "timeFormat": "Formato de hora",
+        "timeZone": "Fuso Horário",
+        "weekStart": "Primeiro Dia da Semana",
+        "defaultCurrency": "Moeda Padrão",
+        "layoutSet": "Conjunto de Layout",
+        "authenticationProvider": "Provedor de Autenticação",
+        "customUrl": "URL Personalizada",
+        "customId": "ID Personalizado",
+        "authTokenLifetime": "Vida útil do token de autenticação (horas)",
+        "authTokenMaxIdleTime": "Tempo máximo de inatividade do token de autenticação (horas)"
+    },
+    "links": {
+        "users": "Usuários",
+        "portalRoles": "Funções",
+        "layoutSet": "Conjunto de Layout",
+        "authenticationProvider": "Provedor de Autenticação",
+        "notes": "Notas"
+    },
+    "tooltips": {
+        "layoutSet": "Permite ter layouts diferentes dos padrões.",
+        "portalRoles": "As Funções de Portal especificadas serão aplicadas a todos os usuários deste portal."
+    },
+    "labels": {
+        "Create Portal": "Criar portal",
+        "User Interface": "Interface do Usuário",
+        "General": "Geral",
+        "Settings": "Configurações"
+    }
+}

@@ -1,0 +1,44 @@
+{
+    "fields": {
+        "name": "Naam",
+        "description": "Beschrijving",
+        "entryCount": "Invoer aantal",
+        "optedOutCount": "Afgemeld aantal",
+        "campaigns": "Campagnes",
+        "endDate": "Einddatum",
+        "targetLists": "Doellijsten",
+        "includingActionList": "Inclusief",
+        "excludingActionList": "Exclusief",
+        "targetStatus": "Doelstatus",
+        "isOptedOut": "Is afgemeld",
+        "sourceCampaign": "Broncampagne",
+        "category": "Categorie"
+    },
+    "links": {
+        "accounts": "Relaties",
+        "contacts": "Contacten",
+        "leads": "Leads",
+        "campaigns": "Campagnes",
+        "massEmails": "Verzamel-e-mails",
+        "category": "Categorie"
+    },
+    "options": {
+        "type": {
+            "Email": "E-mail",
+            "Web": "Web",
+            "Television": "Televisie",
+            "Radio": "Radio",
+            "Newsletter": "Nieuwsbrief"
+        },
+        "targetStatus": {
+            "Opted Out": "Afgemeld",
+            "Listed": "Vermeld"
+        }
+    },
+    "labels": {
+        "Create TargetList": "Creëer Doellijst",
+        "Opted Out": "Afgemeld",
+        "Cancel Opt-Out": "Annuleer afmelding",
+        "Opt-Out": "Afmelden"
+    }
+}

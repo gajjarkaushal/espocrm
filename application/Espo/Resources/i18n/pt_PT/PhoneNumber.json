@@ -1,0 +1,11 @@
+{
+    "fields": {
+        "type": "Tipo",
+        "optOut": "Opted-out",
+        "invalid": "Inválido",
+        "numeric": "Valor numérico"
+    },
+    "presetFilters": {
+        "orphan": "Órfão"
+    }
+}

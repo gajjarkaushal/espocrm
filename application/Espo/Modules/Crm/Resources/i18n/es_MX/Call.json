@@ -1,0 +1,51 @@
+{
+    "fields": {
+        "name": "Nombre",
+        "parent": "Padre",
+        "status": "Estatus",
+        "dateStart": "Fecha de Comienzo",
+        "dateEnd": "Fecha de Finalización",
+        "direction": "Dirección",
+        "duration": "Duración",
+        "description": "Descripción",
+        "users": "Usuarios",
+        "contacts": "Contactos",
+        "leads": "Referencias",
+        "reminders": "Recordatorios",
+        "account": "Cuenta",
+        "acceptanceStatus": "Estatus de Aprobación",
+        "uid": "UID"
+    },
+    "options": {
+        "status": {
+            "Planned": "Planeadas",
+            "Held": "Realizada",
+            "Not Held": "No Realizada"
+        },
+        "direction": {
+            "Outbound": "Saliente",
+            "Inbound": "Entrante"
+        },
+        "acceptanceStatus": {
+            "None": "Ninguno",
+            "Accepted": "Aprobado",
+            "Declined": "Rechazado",
+            "Tentative": "Tentativa"
+        }
+    },
+    "massActions": {
+        "setHeld": "Marcar como Realizada",
+        "setNotHeld": "Marcar como No Realizada"
+    },
+    "labels": {
+        "Create Call": "Crear Llamada",
+        "Set Held": "Marcar como Realizada",
+        "Set Not Held": "Marcar como No Realizada",
+        "Send Invitations": "Enviar Invitaciones"
+    },
+    "presetFilters": {
+        "planned": "Planeadas",
+        "held": "Realizadas",
+        "todays": "De Hoy"
+    }
+}

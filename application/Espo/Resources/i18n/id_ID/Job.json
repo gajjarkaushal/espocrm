@@ -1,0 +1,14 @@
+{
+    "fields": {
+        "executeTime": "mengeksekusi Pada",
+        "scheduledJob": "Pekerjaan Terjadwal"
+    },
+    "options": {
+        "status": {
+            "Pending": "Tunda",
+            "Success": "Berhasil",
+            "Running": "Berjalan",
+            "Failed": "Gagal"
+        }
+    }
+}

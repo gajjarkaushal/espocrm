@@ -1,0 +1,24 @@
+{
+    "labels": {
+        "Create OAuthProvider": "Creëer OAuth-provider"
+    },
+    "fields": {
+        "isActive": "Is actief",
+        "clientId": "Client-ID",
+        "clientSecret": "Geheime Code",
+        "authorizationEndpoint": "Autorisatie-eindpunt",
+        "tokenEndpoint": "Tokeneindpunt",
+        "authorizationRedirectUri": "Omleidings-URI voor autorisatie",
+        "scopes": "Scopen",
+        "scopeSeparator": "Scope Separator",
+        "hasAccessToken": "Heeft toegangstoken",
+        "authorizationPrompt": "Autorisatievraag",
+        "authorizationParams": "Autorisatieparameters"
+    },
+    "links": {
+        "accounts": "Accounts"
+    },
+    "tooltips": {
+        "authorizationParams": "Extra queryparameters die naar het autorisatie-eindpunt moeten worden gestuurd. Opgegeven in JSON-formaat."
+    }
+}

@@ -1,0 +1,7 @@
+{
+    "fields": {
+        "status": "Estatus",
+        "executionTime": "Fecha de Ejecución",
+        "target": "Objetivo"
+    }
+}

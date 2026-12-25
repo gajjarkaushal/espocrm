@@ -1,0 +1,7 @@
+{
+    "fields": {
+        "status": "Status",
+        "executionTime": "Starttijd",
+        "target": "Doel"
+    }
+}

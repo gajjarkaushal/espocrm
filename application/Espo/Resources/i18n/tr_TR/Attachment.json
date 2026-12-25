@@ -1,0 +1,28 @@
+{
+    "fields": {
+        "role": "Rol",
+        "related": "İlgili",
+        "file": "Dosya",
+        "type": "Tip",
+        "field": "Alan",
+        "sourceId": "Kaynak Kimliği",
+        "storage": "Depolama",
+        "size": "Boyut (bytes)"
+    },
+    "options": {
+        "role": {
+            "Attachment": "Ek",
+            "Inline Attachment": "Satır İçi Ek",
+            "Import File": "İçeri al",
+            "Export File": "Dışarı Çıkart",
+            "Mail Merge": "Posta Birleştirme",
+            "Mass Pdf": "Toplu PDF"
+        }
+    },
+    "insertFromSourceLabels": {
+        "Document": "Döküman ekle"
+    },
+    "presetFilters": {
+        "orphan": "Sahipsiz"
+    }
+}

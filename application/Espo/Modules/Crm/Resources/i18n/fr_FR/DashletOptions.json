@@ -1,0 +1,7 @@
+{
+    "fields": {
+        "team": "Équipe",
+        "futureDays": "X prochains jours",
+        "useLastStage": "Groupe par dernier stade atteint"
+    }
+}

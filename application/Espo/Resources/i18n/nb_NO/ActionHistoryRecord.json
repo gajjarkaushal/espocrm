@@ -1,0 +1,30 @@
+{
+    "fields": {
+        "user": "Bruker",
+        "action": "Handling",
+        "createdAt": "Dato",
+        "userType": "Brukertype",
+        "target": "Mål",
+        "targetType": "Måltype",
+        "authToken": "Autentisering Nøkkel",
+        "ipAddress": "IP-adresse",
+        "authLogRecord": "Autentisering Log Historie"
+    },
+    "links": {
+        "authToken": "Autentisering Nøkkel",
+        "authLogRecord": "Autentisering Log Historie",
+        "user": "Bruker",
+        "target": "Mål"
+    },
+    "presetFilters": {
+        "onlyMy": "Kun Min"
+    },
+    "options": {
+        "action": {
+            "read": "Les",
+            "update": "Oppdater",
+            "delete": "Slett",
+            "create": "Opprett"
+        }
+    }
+}

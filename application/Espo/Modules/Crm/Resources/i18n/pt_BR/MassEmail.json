@@ -1,0 +1,58 @@
+{
+    "fields": {
+        "name": "Nome",
+        "status": "Status",
+        "storeSentEmails": "Armazenar e-mails enviados",
+        "startAt": "Data de Início",
+        "fromAddress": "Endereço do Remetente",
+        "fromName": "Nome do Remetente",
+        "replyToAddress": "Endereço de Resposta",
+        "replyToName": "Nome para Resposta",
+        "campaign": "Campanha",
+        "emailTemplate": "Template de e-mail",
+        "inboundEmail": "Conta de E-mail",
+        "targetLists": "Listas de Alvos",
+        "excludingTargetLists": "Excluindo Listas de Alvos",
+        "optOutEntirely": "Cancelado Completamente",
+        "smtpAccount": "Conta SMTP"
+    },
+    "links": {
+        "targetLists": "Listas de Alvos",
+        "excludingTargetLists": "Excluindo Listas de Alvos",
+        "queueItems": "Itens da Fila",
+        "campaign": "Campanha",
+        "emailTemplate": "Modelo de E-mail",
+        "inboundEmail": "Conta de E-mail"
+    },
+    "options": {
+        "status": {
+            "Draft": "Rascunho",
+            "Pending": "Pendente",
+            "In Process": "Em processo",
+            "Complete": "Completo",
+            "Canceled": "Cancelado",
+            "Failed": "Falhou"
+        }
+    },
+    "labels": {
+        "Create MassEmail": "Criar e-mail em massa",
+        "Send Test": "Enviar Teste",
+        "System SMTP": "SMTP do sistema",
+        "system": "sistema",
+        "group": "grupo"
+    },
+    "messages": {
+        "selectAtLeastOneTarget": "Selecione pelo menos um alvo.",
+        "testSent": "Os e-mails de teste devem ter sido enviados"
+    },
+    "tooltips": {
+        "optOutEntirely": "Os endereços de e-mail de destinatários que cancelaram a assinatura serão marcados como desativados e não receberão mais e-mails em massa.",
+        "targetLists": "Alvos que devem receber mensagens.",
+        "excludingTargetLists": "Alvos que não devem receber mensagens.",
+        "storeSentEmails": "Os e-mails serão armazenados no CRM."
+    },
+    "presetFilters": {
+        "actual": "Ativo",
+        "complete": "Completo"
+    }
+}

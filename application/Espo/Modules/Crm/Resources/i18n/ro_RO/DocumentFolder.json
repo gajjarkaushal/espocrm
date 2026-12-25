@@ -1,0 +1,10 @@
+{
+    "labels": {
+        "Create DocumentFolder": "Creează dosar de documente",
+        "Manage Categories": "Gestionează dosarele",
+        "Documents": "Documente"
+    },
+    "links": {
+        "documents": "Documente"
+    }
+}

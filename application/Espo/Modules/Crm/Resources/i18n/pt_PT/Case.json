@@ -1,0 +1,63 @@
+{
+    "fields": {
+        "name": "Nome",
+        "number": "Número",
+        "status": "Estado",
+        "account": "Conta",
+        "contact": "Contacto",
+        "contacts": "Contactos",
+        "priority": "Prioridade",
+        "type": "Tipo",
+        "description": "Descrição",
+        "inboundEmail": "Conta de email do grupo",
+        "lead": "Lead",
+        "attachments": "Anexos",
+        "originalEmail": "Email original",
+        "isInternal": "Oculto do portal"
+    },
+    "links": {
+        "inboundEmail": "Conta de email do grupo",
+        "account": "Conta",
+        "contact": "Contacto (Primário)",
+        "Contacts": "Contactos",
+        "meetings": "Reuniões",
+        "calls": "Chamadas",
+        "tasks": "Tarefas",
+        "emails": "emails",
+        "articles": "Artigos da Base de Conhecimento",
+        "lead": "Lead",
+        "attachments": "Anexos"
+    },
+    "options": {
+        "status": {
+            "New": "Novo",
+            "Assigned": "Atribuído",
+            "Pending": "Pendente",
+            "Closed": "Fechado",
+            "Rejected": "Rejeitado",
+            "Duplicate": "Duplicado"
+        },
+        "priority": {
+            "Low": "Baixo",
+            "Normal": "Normal",
+            "High": "Alto",
+            "Urgent": "Urgente"
+        },
+        "type": {
+            "Question": "Questão",
+            "Incident": "Incidente",
+            "Problem": "Problema"
+        }
+    },
+    "labels": {
+        "Create Case": "Criar Caso",
+        "Close": "Fechar",
+        "Reject": "Rejeitar",
+        "Closed": "Fechado",
+        "Rejected": "Rejeitado"
+    },
+    "presetFilters": {
+        "open": "Abrir",
+        "closed": "Fechado"
+    }
+}

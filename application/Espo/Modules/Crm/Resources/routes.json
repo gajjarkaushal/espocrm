@@ -1,0 +1,190 @@
+[
+    {
+        "route": "/Activities/:parentType/:id/composeEmailAddressList",
+        "method": "get",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\Activities\\Api\\GetComposeAddressList"
+    },
+    {
+        "route": "/Activities/:parentType/:id/:type",
+        "method": "get",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\Activities\\Api\\Get"
+    },
+    {
+        "route": "/Activities/:parentType/:id/:type/list/:targetType",
+        "method": "get",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\Activities\\Api\\GetListTyped"
+    },
+    {
+        "route": "/Activities/reminders/:id",
+        "method": "delete",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\Activities\\Api\\DeleteReminder"
+    },
+    {
+        "route": "/Activities/upcoming",
+        "method": "get",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\Activities\\Api\\GetUpcoming"
+    },
+    {
+        "route": "/Activities",
+        "method": "get",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\Calendar\\Api\\GetCalendar"
+    },
+    {
+        "route": "/Timeline",
+        "method": "get",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\Calendar\\Api\\GetTimeline"
+    },
+    {
+        "route": "/Timeline/busyRanges",
+        "method": "get",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\Calendar\\Api\\GetBusyRanges"
+    },
+    {
+        "route": "/Case/:id/emailAddressList",
+        "method": "get",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\Case\\Api\\GetEmailAddressList"
+    },
+    {
+        "route": "/Opportunity/:id/emailAddressList",
+        "method": "get",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\Opportunity\\Api\\GetEmailAddressList"
+    },
+    {
+        "route": "/Lead/:id/convert",
+        "method": "post",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\Lead\\Api\\PostConvert"
+    },
+    {
+        "route": "/Lead/:id/convertAttributes",
+        "method": "get",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\Lead\\Api\\GetConvertAttributes"
+    },
+    {
+        "route": "/MassEmail/:id/sendTest",
+        "method": "post",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\MassEmail\\Api\\PostSendTest"
+    },
+    {
+        "route": "/MassEmail/smtpAccountDataList",
+        "method": "get",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\MassEmail\\Api\\GetSmtpAccountDataList"
+    },
+    {
+        "route": "/Meeting/:id/sendInvitations",
+        "method": "post",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\Meeting\\Api\\PostSendInvitations",
+        "params": {
+            "entityType": "Meeting"
+        }
+    },
+    {
+        "route": "/Meeting/:id/sendCancellation",
+        "method": "post",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\Meeting\\Api\\PostSendCancellation",
+        "params": {
+            "entityType": "Meeting"
+        }
+    },
+    {
+        "route": "/Meeting/:id/acceptanceStatus",
+        "method": "put",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\Meeting\\Api\\PutAcceptanceStatus",
+        "params": {
+            "entityType": "Meeting"
+        }
+    },
+    {
+        "route": "/Call/:id/sendInvitations",
+        "method": "post",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\Meeting\\Api\\PostSendInvitations",
+        "params": {
+            "entityType": "Call"
+        }
+    },
+    {
+        "route": "/Call/:id/sendCancellation",
+        "method": "post",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\Meeting\\Api\\PostSendCancellation",
+        "params": {
+            "entityType": "Call"
+        }
+    },
+    {
+        "route": "/Call/:id/acceptanceStatus",
+        "method": "put",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\Meeting\\Api\\PutAcceptanceStatus",
+        "params": {
+            "entityType": "Call"
+        }
+    },
+    {
+        "route": "/Meeting/:id/attendees",
+        "method": "get",
+        "params": {
+            "controller": "Meeting",
+            "action": "attendees"
+        }
+    },
+    {
+        "route": "/Call/:id/attendees",
+        "method": "get",
+        "params": {
+            "controller": "Call",
+            "action": "attendees"
+        }
+    },
+    {
+        "route": "/Campaign/:id/generateMailMerge",
+        "method": "post",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\Campaign\\Api\\PostGenerateMailMerge"
+    },
+    {
+        "route": "/TargetList/:id/optedOut",
+        "method": "get",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\TargetList\\Api\\GetOptedOut"
+    },
+    {
+        "route": "/TargetList/:id/optedOut/:targetType/:targetId",
+        "method": "put",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\TargetList\\Api\\PutOptedOut"
+    },
+    {
+        "route": "/TargetList/:id/optedOut/:targetType/:targetId",
+        "method": "delete",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\TargetList\\Api\\DeleteOptedOut"
+    },
+    {
+        "route": "/TargetList/:id/:link/unlinkAll",
+        "method": "post",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\TargetList\\Api\\PostUnlinkAll"
+    },
+    {
+        "route": "/Campaign/unsubscribe/:id",
+        "method": "post",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\MassEmail\\Api\\PostUnsubscribe",
+        "noAuth": true
+    },
+    {
+        "route": "/Campaign/unsubscribe/:id",
+        "method": "delete",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\MassEmail\\Api\\DeleteUnsubscribe",
+        "noAuth": true
+    },
+    {
+        "route": "/Campaign/unsubscribe/:emailAddress/:hash",
+        "method": "post",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\MassEmail\\Api\\PostUnsubscribe",
+        "noAuth": true
+    },
+    {
+        "route": "/Campaign/unsubscribe/:emailAddress/:hash",
+        "method": "delete",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\MassEmail\\Api\\DeleteUnsubscribe",
+        "noAuth": true
+    },
+    {
+        "route": "/KnowledgeBaseArticle/:id/attachments/copy",
+        "method": "post",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\KnowledgeBase\\Api\\PostAttachmentsCopy"
+    }
+]

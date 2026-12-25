@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "status": "Stav",
+        "executeTime": "Vykonať v",
+        "attempts": "Zostávajúce pokusy",
+        "failedAttempts": "Zlyhané pokusy",
+        "scheduledJob": "Naplánovaný beh",
+        "scheduledJobJob": "Názov naplánovaného behu",
+        "data": "Dáta"
+    },
+    "options": {
+        "status": {
+            "Pending": "Nerozhodnutý",
+            "Success": "Úspešný",
+            "Running": "Prebiehajúci",
+            "Failed": "Chybný"
+        }
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "fields": {
+        "user": "Пользователь",
+        "action": "Действие",
+        "createdAt": "Дата",
+        "userType": "Тип пользователя",
+        "target": "Цель",
+        "targetType": "Тип цели",
+        "authToken": "Токен аутентификации",
+        "ipAddress": "IP адрес",
+        "authLogRecord": "Запись журнала Аутентификации"
+    },
+    "links": {
+        "authToken": "Токен аутентификации",
+        "authLogRecord": "Запись журнал Аутентификации",
+        "user": "Пользователь",
+        "target": "Цель"
+    },
+    "presetFilters": {
+        "onlyMy": "Только мои"
+    },
+    "options": {
+        "action": {
+            "read": "Прочитано",
+            "update": "Обновить",
+            "delete": "Удалить",
+            "create": "Создать"
+        }
+    }
+}

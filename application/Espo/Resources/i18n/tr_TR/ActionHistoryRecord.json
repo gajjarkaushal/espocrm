@@ -1,0 +1,28 @@
+{
+    "fields": {
+        "user": "Kullanıcı",
+        "action": "Eylem",
+        "createdAt": "Tarih",
+        "userType": "Kullanıcı Tipi",
+        "target": "Hedef",
+        "targetType": "Hedef Tipi",
+        "ipAddress": "IP Adresi",
+        "authLogRecord": "Kimlik Doğrulama Kaydı"
+    },
+    "links": {
+        "authLogRecord": "Kimlik Doğrulama Kaydı",
+        "user": "Kullanıcı",
+        "target": "Hedef"
+    },
+    "presetFilters": {
+        "onlyMy": "Sadece Benim"
+    },
+    "options": {
+        "action": {
+            "read": "Oku",
+            "update": "Güncelle",
+            "delete": "Sil",
+            "create": "Oluştur"
+        }
+    }
+}

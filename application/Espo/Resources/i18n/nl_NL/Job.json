@@ -1,0 +1,29 @@
+{
+    "fields": {
+        "status": "Status",
+        "executeTime": "Uitvoeren op",
+        "executedAt": "Uitgevoerd op",
+        "startedAt": "Begonnen op",
+        "attempts": "Pogingen over",
+        "failedAttempts": "Mislukte pogingen",
+        "scheduledJob": "Geplande Opdracht",
+        "scheduledJobJob": "Naam geplande taak",
+        "data": "Data",
+        "targetType": "Doeltype",
+        "targetId": "Doel-ID",
+        "number": "Nummer",
+        "queue": "Wachtrij",
+        "group": "Groep",
+        "className": "Classnaam",
+        "targetGroup": "Doelgroep",
+        "job": "Taak"
+    },
+    "options": {
+        "status": {
+            "Pending": "In behandeling",
+            "Success": "Succesvol",
+            "Running": "Actief",
+            "Failed": "Mislukt"
+        }
+    }
+}

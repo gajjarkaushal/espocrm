@@ -1,0 +1,8 @@
+{
+    "options": {
+        "job": {
+            "ProcessMassEmail": "Trimite emailuri în masă",
+            "ControlKnowledgeBaseArticleStatus": "Controlează starea articolelor din baza de cunoștințe"
+        }
+    }
+}

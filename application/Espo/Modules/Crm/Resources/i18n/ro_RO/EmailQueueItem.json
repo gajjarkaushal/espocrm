@@ -1,0 +1,29 @@
+{
+    "fields": {
+        "name": "Nume",
+        "status": "Stare",
+        "target": "Țintă",
+        "sentAt": "Data trimiterii",
+        "attemptCount": "Încercări",
+        "emailAddress": "Adresă de email",
+        "massEmail": "Email în masă",
+        "isTest": "Test"
+    },
+    "links": {
+        "target": "Țintă",
+        "massEmail": "Email în masă"
+    },
+    "options": {
+        "status": {
+            "Pending": "În așteptare",
+            "Sent": "Trimis",
+            "Failed": "Eșuat",
+            "Sending": "Se trimite"
+        }
+    },
+    "presetFilters": {
+        "pending": "În așteptare",
+        "sent": "Trimise",
+        "failed": "Eșuate"
+    }
+}

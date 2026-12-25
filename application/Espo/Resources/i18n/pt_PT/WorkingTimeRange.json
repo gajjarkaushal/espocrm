@@ -1,0 +1,31 @@
+{
+    "labels": {
+        "Create WorkingTimeRange": "Criar exceção",
+        "Calendars": "Calendários"
+    },
+    "fields": {
+        "timeRanges": "Agenda",
+        "dateStart": "Data de início",
+        "dateEnd": "Data de fim",
+        "type": "Tipo",
+        "calendars": "Calendário",
+        "users": "Utilizador"
+    },
+    "links": {
+        "calendars": "Calendário",
+        "users": "Utilizadores"
+    },
+    "options": {
+        "type": {
+            "Non-working": "Não está a trabalhar",
+            "Working": "Está a trabalhar"
+        }
+    },
+    "presetFilters": {
+        "actual": "Atual"
+    },
+    "tooltips": {
+        "calendars": "Calendários aos quais aplicar a exceção. A exceção será aplicada a todos os utilizadores dos calendários selecionados.\n\nDeixe o campo vazio se precisar de aplicar a exceção apenas a utilizadores específicos.",
+        "users": "Utilizadores específicos aos quais aplicar a exceção."
+    }
+}

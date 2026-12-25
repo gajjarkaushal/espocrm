@@ -1,0 +1,10 @@
+{
+    "fields": {
+        "acceptanceStatus": "قبولیت کی حیثیت",
+        "acceptanceStatusMeetings": "قبولیت کی حیثیت (ملاقاتیں)",
+        "acceptanceStatusCalls": "قبولیت کی حیثیت (کالز)"
+    },
+    "links": {
+        "targetLists": "ہدف کی فہرستیں"
+    }
+}

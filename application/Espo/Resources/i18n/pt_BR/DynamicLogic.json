@@ -1,0 +1,36 @@
+{
+    "labels": {
+        "Field": "Campo"
+    },
+    "options": {
+        "operators": {
+            "equals": "Igual",
+            "notEquals": "Não igual",
+            "greaterThan": "Maior que",
+            "lessThan": "Menor que",
+            "greaterThanOrEquals": "Maior ou igual",
+            "lessThanOrEquals": "Menor ou igual",
+            "in": "Em",
+            "notIn": "Não em",
+            "inPast": "No passado",
+            "inFuture": "É Futuro",
+            "isToday": "É Hoje",
+            "isTrue": "É verdadeiro",
+            "isFalse": "É falso",
+            "isEmpty": "É vazio",
+            "isNotEmpty": "Não Está Vazio",
+            "contains": "Contém",
+            "has": "Contém",
+            "notContains": "Não contém",
+            "notHas": "Não contém",
+            "startsWith": "Começa Com",
+            "endsWith": "Termina Com",
+            "matches": "Corresponde a (regex)"
+        }
+    },
+    "fields": {
+        "localField": "Campo local",
+        "foreignField": "Campo estrangeiro",
+        "matchRequired": "Correspondência obrigatória"
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "fields": {
+        "name": "Nume",
+        "parent": "Părinte",
+        "status": "Stare",
+        "dateStart": "Data de început",
+        "dateEnd": "Data scadentă",
+        "dateStartDate": "Data de început (toată ziua)",
+        "dateEndDate": "Data de încheiere (toată ziua)",
+        "priority": "Prioritate",
+        "description": "Descriere",
+        "isOverdue": "Restant",
+        "account": "Cont",
+        "dateCompleted": "Data finalizării",
+        "attachments": "Atașamente",
+        "reminders": "Mementouri",
+        "contact": "Contact",
+        "originalEmail": "Email original"
+    },
+    "links": {
+        "attachments": "Atașamente",
+        "account": "Cont",
+        "contact": "Contact",
+        "email": "Email"
+    },
+    "options": {
+        "status": {
+            "Not Started": "Neîncepută",
+            "Started": "Începută",
+            "Completed": "Finalizată",
+            "Canceled": "Anulată",
+            "Deferred": "Amânată"
+        },
+        "priority": {
+            "Low": "Scăzută",
+            "Normal": "Normală",
+            "High": "Ridicată",
+            "Urgent": "Urgentă"
+        }
+    },
+    "labels": {
+        "Create Task": "Creează sarcină",
+        "Complete": "Finalizează",
+        "overdue": "restant"
+    },
+    "presetFilters": {
+        "actual": "Deschise",
+        "completed": "Finalizate",
+        "deferred": "Amânate",
+        "todays": "De astăzi",
+        "overdue": "Restante"
+    },
+    "nameOptions": {
+        "replyToEmail": "Răspuns la email"
+    }
+}

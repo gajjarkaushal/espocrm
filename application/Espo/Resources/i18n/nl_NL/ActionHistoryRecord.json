@@ -1,0 +1,30 @@
+{
+    "fields": {
+        "user": "Gebruiker",
+        "action": "Actie",
+        "createdAt": "Datum",
+        "userType": "Type gebruiker",
+        "target": "Doel",
+        "targetType": "Doeltype",
+        "authToken": "Auth-sleutel",
+        "ipAddress": "IP-adres",
+        "authLogRecord": "Auth-logrecord"
+    },
+    "links": {
+        "authToken": "Auth-sleutel",
+        "authLogRecord": "Auth-logrecord",
+        "user": "Gebruiker",
+        "target": "Doel"
+    },
+    "presetFilters": {
+        "onlyMy": "Alleen mijn"
+    },
+    "options": {
+        "action": {
+            "read": "Lees",
+            "update": "Update",
+            "delete": "Verwijder",
+            "create": "Creëer"
+        }
+    }
+}

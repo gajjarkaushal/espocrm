@@ -1,0 +1,12 @@
+{
+    "layouts": {
+        "detailConvert": "Convertire lead",
+        "listForAccount": "Listă (pentru cont)",
+        "listForContact": "Listă (pentru contact)"
+    },
+    "templates": {
+        "invitation": "Invitație",
+        "cancellation": "Anulare",
+        "reminder": "Memento"
+    }
+}

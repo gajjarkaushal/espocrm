@@ -1,0 +1,51 @@
+{
+    "fields": {
+        "name": "Nume",
+        "parent": "Părinte",
+        "status": "Stare",
+        "dateStart": "Data de început",
+        "dateEnd": "Data de încheiere",
+        "direction": "Direcție",
+        "duration": "Durată",
+        "description": "Descriere",
+        "users": "Utilizatori",
+        "contacts": "Contacte",
+        "leads": "Leaduri",
+        "reminders": "Mementouri",
+        "account": "Cont",
+        "acceptanceStatus": "Stare de acceptare",
+        "uid": "UID"
+    },
+    "options": {
+        "status": {
+            "Planned": "Planificat",
+            "Held": "Efectuat",
+            "Not Held": "Neefectuat"
+        },
+        "direction": {
+            "Outbound": "Ieșire",
+            "Inbound": "Intrare"
+        },
+        "acceptanceStatus": {
+            "None": "Fără răspuns",
+            "Accepted": "Acceptat",
+            "Declined": "Refuzat",
+            "Tentative": "Provizoriu"
+        }
+    },
+    "massActions": {
+        "setHeld": "Marchează ca efectuat",
+        "setNotHeld": "Marchează ca neefectuat"
+    },
+    "labels": {
+        "Create Call": "Creează apel",
+        "Set Held": "Marchează ca efectuat",
+        "Set Not Held": "Marchează ca neefectuat",
+        "Send Invitations": "Trimite invitații"
+    },
+    "presetFilters": {
+        "planned": "Planificate",
+        "held": "Efectuate",
+        "todays": "De astăzi"
+    }
+}

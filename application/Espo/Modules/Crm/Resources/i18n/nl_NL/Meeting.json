@@ -1,0 +1,64 @@
+{
+    "fields": {
+        "name": "Naam",
+        "parent": "Behorende bij",
+        "status": "Status",
+        "dateStart": "Startdatum",
+        "dateEnd": "Einddatum",
+        "duration": "Duur",
+        "description": "Beschrijving",
+        "users": "Gebruikers",
+        "contacts": "Contacten",
+        "leads": "Leads",
+        "reminders": "Herinneringen",
+        "account": "Relatie",
+        "acceptanceStatus": "Acceptatiestatus",
+        "dateStartDate": "Startdatum (de hele dag)",
+        "dateEndDate": "Datum einde (hele dag)",
+        "isAllDay": "Is de hele dag",
+        "sourceEmail": "Bron-e-mail",
+        "uid": "UID",
+        "joinUrl": "Deelname-URL",
+        "externalService": "Online locatie"
+    },
+    "options": {
+        "status": {
+            "Planned": "Gepland",
+            "Held": "Gedaan",
+            "Not Held": "Niet gedaan"
+        },
+        "acceptanceStatus": {
+            "None": "Geen",
+            "Accepted": "Geaccepteerd",
+            "Declined": "Geweigerd",
+            "Tentative": "Voorlopig"
+        }
+    },
+    "massActions": {
+        "setHeld": "Gedaan",
+        "setNotHeld": "Niet gedaan"
+    },
+    "labels": {
+        "Create Meeting": "Creëer Vergadering",
+        "Set Held": "Gedaan",
+        "Set Not Held": "Niet gedaan",
+        "Send Invitations": "Uitnodiging versturen",
+        "Send Cancellation": "Annulering verzenden",
+        "on time": "op tijd",
+        "before": "voor",
+        "All-Day": "Hele dag",
+        "Acceptance": "Acceptatie"
+    },
+    "presetFilters": {
+        "planned": "Gepland",
+        "held": "Gedaan",
+        "todays": "Vandaag"
+    },
+    "messages": {
+        "sendInvitationsToSelectedAttendees": "De geselecteerde deelnemers krijgen een uitnodiging per e-mail.",
+        "sendCancellationsToSelectedAttendees": "Annuleringsmails zullen naar de geselecteerde deelnemers worden gestuurd.",
+        "selectAcceptanceStatus": "Stel uw acceptatiestatus in.",
+        "nothingHasBeenSent": "Er is niets verzonden",
+        "invitationsSentTo": "Een uitnodigingsmail is verzonden aan: {recipients}.\n\nKon niet verzonden worden aan: {failedRecipients}."
+    }
+}

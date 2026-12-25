@@ -1,0 +1,15 @@
+{
+    "fields": {
+        "exportPermission": "Eksporter tilladelse",
+        "massUpdatePermission": "Tilladelse til masse opdatering"
+    },
+    "links": {
+        "users": "Brugere"
+    },
+    "labels": {
+        "Access": "Adgang",
+        "Create PortalRole": "Opret Portalrolle",
+        "Scope Level": "Adgangsniveau",
+        "Field Level": "Feltniveau"
+    }
+}

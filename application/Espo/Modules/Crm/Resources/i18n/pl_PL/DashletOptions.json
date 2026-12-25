@@ -1,0 +1,7 @@
+{
+    "fields": {
+        "team": "Zespół",
+        "futureDays": "Następne X Dni",
+        "useLastStage": "Grupuj według ostatniego osiągniętego etapu"
+    }
+}

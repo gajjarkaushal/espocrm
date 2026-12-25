@@ -1,0 +1,40 @@
+{
+    "fields": {
+        "name": "Naam",
+        "status": "Status",
+        "isHtml": "HTML",
+        "body": "Inhoud",
+        "subject": "Onderwerp",
+        "attachments": "Bijlagen",
+        "oneOff": "Eenmalig",
+        "category": "Categorie",
+        "insertField": "Positiehouders"
+    },
+    "labels": {
+        "Create EmailTemplate": "Creëer E-mailsjabloon",
+        "Info": "Info",
+        "Available placeholders": "Beschikbare aanduidingen"
+    },
+    "options": {
+        "status": {
+            "Active": "Actief",
+            "Inactive": "Inactief"
+        }
+    },
+    "messages": {
+        "infoText": "Beschikbare plaatshouders:\n\n{optOutUrl} &#8211; URL voor een afmeldlink;\n\n{optOutLink} &#8211; een afmeldlink."
+    },
+    "tooltips": {
+        "oneOff": "Vink aan als u deze sjabloon maar één keer gaat gebruiken. Bijv. voor verzamel-e-mail."
+    },
+    "presetFilters": {
+        "actual": "Actief"
+    },
+    "placeholderTexts": {
+        "today": "Datum van vandaag",
+        "now": "Huidige datum en tijd",
+        "currentYear": "Huidig jaar",
+        "optOutUrl": "URL voor een afmeldlink",
+        "optOutLink": "een afmeldlink"
+    }
+}

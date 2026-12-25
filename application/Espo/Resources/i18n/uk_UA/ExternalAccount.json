@@ -1,0 +1,8 @@
+{
+    "labels": {
+        "Connect": "Під'єднати",
+        "Disconnect": "Від'єднати",
+        "Disconnected": "Від'єднаний",
+        "Connected": "Під'єднаний"
+    }
+}

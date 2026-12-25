@@ -1,0 +1,90 @@
+{
+    "fields": {
+        "name": "Nombre",
+        "description": "Descripción",
+        "status": "Estatus",
+        "type": "Tipo",
+        "startDate": "Fecha de Inicio",
+        "endDate": "Fecha de Fin",
+        "targetLists": "Lista de Intereses",
+        "excludingTargetLists": "Listas de Intereses Excluidas",
+        "sentCount": "Enviado",
+        "openedCount": "Abierto",
+        "clickedCount": "Cliqueados",
+        "optedOutCount": "Excluido",
+        "bouncedCount": "Rebotados",
+        "optedInCount": "Opt-In aceptado",
+        "hardBouncedCount": "Rebote Duro",
+        "softBouncedCount": "Rebote Suave",
+        "leadCreatedCount": "Referencias Creadas",
+        "revenue": "Ingresos",
+        "revenueConverted": "Ingresos (convertido)",
+        "budget": "Presupuesto",
+        "budgetConverted": "Presupuesto (convertido)",
+        "budgetCurrency": "Moneda del presupuesto",
+        "contactsTemplate": "Plantilla de Contactos",
+        "leadsTemplate": "Plantilla de Referencias",
+        "accountsTemplate": "Plantilla de Cuentas",
+        "usersTemplate": "Plantilla de Usuarios",
+        "mailMergeOnlyWithAddress": "Saltar registros sin dirección capturada"
+    },
+    "links": {
+        "targetLists": "Listas de Intereses",
+        "excludingTargetLists": "Listas de Intereses Excluidas",
+        "accounts": "Cuentas",
+        "contacts": "Contactos",
+        "leads": "Referencias",
+        "opportunities": "Oportunidades",
+        "campaignLogRecords": "Historial",
+        "massEmails": "Correos Masivos",
+        "trackingUrls": "URLs de Seguimiento",
+        "contactsTemplate": "Plantilla de Contactos",
+        "leadsTemplate": "Plantilla de Referencias",
+        "accountsTemplate": "Plantilla de Cuentas",
+        "usersTemplate": "Plantilla de Usuarios"
+    },
+    "options": {
+        "type": {
+            "Email": "Correo electrónico",
+            "Informational Email": "Correo informativo",
+            "Web": "Web",
+            "Television": "Televisión",
+            "Radio": "Radio",
+            "Newsletter": "Boletín",
+            "Mail": "Correo"
+        },
+        "status": {
+            "Planning": "Planificación",
+            "Active": "Activo",
+            "Inactive": "Inactivo",
+            "Complete": "Completada"
+        }
+    },
+    "labels": {
+        "Create Campaign": "Crear Campaña",
+        "Target Lists": "Listas de Intereses",
+        "Statistics": "Estadísticas",
+        "hard": "duro",
+        "soft": "suave",
+        "Unsubscribe": "Cancelar suscripción",
+        "Mass Emails": "Correos Masivos",
+        "Email Templates": "Plantillas de Correo",
+        "Unsubscribe again": "Cancelar otra vez la suscripción",
+        "Subscribe again": "Volverse a suscribir",
+        "Create Target List": "Crear Lista de Intereses",
+        "Mail Merge": "Combinar correspondencia",
+        "Generate Mail Merge PDF": "Generar PDF de combinación de correspondencia"
+    },
+    "presetFilters": {
+        "active": "Activo"
+    },
+    "messages": {
+        "cannotChangeType": "No se puede cambiar el tipo.",
+        "unsubscribed": "Usted ha cancelado la suscripción a nuestra lista de correo.",
+        "subscribedAgain": "Usted se ha vuelto a suscribir."
+    },
+    "tooltips": {
+        "targetLists": "Intereses que deben recibir mensajes.",
+        "excludingTargetLists": "Los intereses que no deben recibir mensajes."
+    }
+}

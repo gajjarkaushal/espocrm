@@ -1,0 +1,15 @@
+{
+    "fields": {
+        "message": "Bericht",
+        "code": "Code",
+        "level": "Niveau",
+        "exceptionClass": "Uitzonderingsklasse",
+        "file": "Bestand",
+        "line": "Regel",
+        "requestMethod": "Aanvraagmethode",
+        "requestResourcePath": "Aangevraagd bronpad"
+    },
+    "presetFilters": {
+        "errors": "Fouten"
+    }
+}

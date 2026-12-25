@@ -1,0 +1,63 @@
+{
+    "fields": {
+        "name": "Nume",
+        "number": "Număr",
+        "status": "Stare",
+        "account": "Cont",
+        "contact": "Contact",
+        "contacts": "Contacte",
+        "priority": "Prioritate",
+        "type": "Tip",
+        "description": "Descriere",
+        "inboundEmail": "Cont de email de grup",
+        "lead": "Lead",
+        "attachments": "Atașamente",
+        "originalEmail": "Email original",
+        "isInternal": "Ascuns în portal"
+    },
+    "links": {
+        "inboundEmail": "Cont de email de grup",
+        "account": "Cont",
+        "contact": "Contact (principal)",
+        "Contacts": "Contacte",
+        "meetings": "Întâlniri",
+        "calls": "Apeluri",
+        "tasks": "Sarcini",
+        "emails": "Emailuri",
+        "articles": "Articole din baza de cunoștințe",
+        "lead": "Lead",
+        "attachments": "Atașamente"
+    },
+    "options": {
+        "status": {
+            "New": "Nou",
+            "Assigned": "Alocat",
+            "Pending": "În așteptare",
+            "Closed": "Închis",
+            "Rejected": "Respins",
+            "Duplicate": "Duplicat"
+        },
+        "priority": {
+            "Low": "Scăzută",
+            "Normal": "Normală",
+            "High": "Ridicată",
+            "Urgent": "Urgentă"
+        },
+        "type": {
+            "Question": "Întrebare",
+            "Incident": "Incident",
+            "Problem": "Problemă"
+        }
+    },
+    "labels": {
+        "Create Case": "Creează caz",
+        "Close": "Închide",
+        "Reject": "Respinge",
+        "Closed": "Închis",
+        "Rejected": "Respins"
+    },
+    "presetFilters": {
+        "open": "Deschise",
+        "closed": "Închise"
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "fields": {
+        "name": "Nombre",
+        "parent": "Padre",
+        "status": "Estatus",
+        "dateStart": "Fecha de Comienzo",
+        "dateEnd": "Fecha de vencimiento",
+        "dateStartDate": "Fecha de Inicio (todo el día)",
+        "dateEndDate": "Fecha de fin (todo el día)",
+        "priority": "Prioridad",
+        "description": "Descripción",
+        "isOverdue": "Atrasado",
+        "account": "Cuenta",
+        "dateCompleted": "Fecha de completado",
+        "attachments": "Adjuntos",
+        "reminders": "Recordatorios",
+        "contact": "Contacto",
+        "originalEmail": "Correo original"
+    },
+    "links": {
+        "attachments": "Adjuntos",
+        "account": "Cuenta",
+        "contact": "Contacto",
+        "email": "Correo"
+    },
+    "options": {
+        "status": {
+            "Not Started": "Sin Empezar",
+            "Started": "Comenzada",
+            "Completed": "Completada",
+            "Canceled": "Cancelada",
+            "Deferred": "Diferida"
+        },
+        "priority": {
+            "Low": "Baja",
+            "Normal": "Normal",
+            "High": "Alta",
+            "Urgent": "Urgente"
+        }
+    },
+    "labels": {
+        "Create Task": "Crear Tarea",
+        "Complete": "Completada",
+        "overdue": "atrasado"
+    },
+    "presetFilters": {
+        "actual": "Actuales",
+        "completed": "Completado",
+        "deferred": "Diferida",
+        "todays": "De Hoy",
+        "overdue": "Atrasadas"
+    },
+    "nameOptions": {
+        "replyToEmail": "Responder al correo"
+    }
+}

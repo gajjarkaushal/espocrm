@@ -1,0 +1,26 @@
+{
+    "fields": {
+        "enabled": "Activado",
+        "clientId": "ID Cliente",
+        "clientSecret": "Secreto del Cliente",
+        "redirectUri": "URI de redirección",
+        "apiKey": "Llave API",
+        "siteKey": "Llave del sitio",
+        "secretKey": "Llave Secreta",
+        "scoreThreshold": "Umbral de puntuación",
+        "mapId": "ID del mapa"
+    },
+    "titles": {
+        "GoogleMaps": "Mapas de Google",
+        "GoogleReCaptcha": "Google reCAPTCHA"
+    },
+    "messages": {
+        "selectIntegration": "Seleccione una integración en el menú.",
+        "noIntegrations": "No hay integraciones disponibles"
+    },
+    "help": {
+        "GoogleReCaptcha": "Obtenga la Llave del sitio y la Llave Secreta en [Google](https://www.google.com/recaptcha/).",
+        "Google": "**Obtenga las credenciales de OAuth 2.0 desde la Consola de Google Developers.**\n\nVisite la [Consola de Google Developers](https://console.developers.google.com/project) para obtener las credenciales de OAuth 2.0, tales como ID de cliente y Secreto del cliente, que son conocidas tanto por Google como por la aplicación EspoCRM.",
+        "GoogleMaps": "Obtenga la llave API [aquí](https://developers.google.com/maps/documentation/javascript/get-api-key)."
+    }
+}

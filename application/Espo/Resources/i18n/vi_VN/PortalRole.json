@@ -1,0 +1,11 @@
+{
+    "fields": {
+        "exportPermission": "Quyền xuất dữ liệu"
+    },
+    "links": {
+        "users": "Tài khoản"
+    },
+    "labels": {
+        "Access": "Truy cập"
+    }
+}

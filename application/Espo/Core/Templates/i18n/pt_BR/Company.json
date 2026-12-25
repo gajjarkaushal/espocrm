@@ -1,0 +1,15 @@
+{
+    "fields": {
+        "billingAddress": "Endereço de Cobrança",
+        "shippingAddress": "Endereço de Entrega",
+        "website": "Website"
+    },
+    "links": {
+        "meetings": "Reuniões",
+        "calls": "Ligações",
+        "tasks": "Tarefas"
+    },
+    "labels": {
+        "Create {entityType}": "Criar {entityTypeTranslated}"
+    }
+}

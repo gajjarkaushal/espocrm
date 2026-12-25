@@ -1,0 +1,36 @@
+{
+    "labels": {
+        "Field": "Câmp"
+    },
+    "options": {
+        "operators": {
+            "equals": "Egal cu",
+            "notEquals": "Diferit de",
+            "greaterThan": "Mai mare decât",
+            "lessThan": "Mai mic decât",
+            "greaterThanOrEquals": "Mai mare sau egal cu",
+            "lessThanOrEquals": "Mai mic sau egal cu",
+            "in": "În",
+            "notIn": "Nu în",
+            "inPast": "În trecut",
+            "inFuture": "În viitor",
+            "isToday": "Este astăzi",
+            "isTrue": "Este adevărat",
+            "isFalse": "Este fals",
+            "isEmpty": "Este gol",
+            "isNotEmpty": "Nu este gol",
+            "contains": "Conține",
+            "has": "Conține",
+            "notContains": "Nu conține",
+            "notHas": "Nu conține",
+            "startsWith": "Începe cu",
+            "endsWith": "Se termină cu",
+            "matches": "Corespunde (expresie regulată)"
+        }
+    },
+    "fields": {
+        "localField": "Câmp local",
+        "foreignField": "Câmp extern",
+        "matchRequired": "Potrivire obligatorie"
+    }
+}

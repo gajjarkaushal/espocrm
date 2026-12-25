@@ -1,0 +1,10 @@
+{
+    "fields": {
+        "skipNotifications": "Omite notificările"
+    },
+    "labels": {
+        "Create EmailFolder": "Creează dosar",
+        "Manage Folders": "Gestionează dosarele",
+        "Emails": "Emailuri"
+    }
+}

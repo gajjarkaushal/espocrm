@@ -1,0 +1,40 @@
+{
+    "fields": {
+        "name": "Nombre",
+        "status": "Estado",
+        "isHtml": "HTML",
+        "body": "Cuerpo",
+        "subject": "Asunto",
+        "attachments": "Adjuntos",
+        "oneOff": "Único",
+        "category": "Categoría",
+        "insertField": "Marcadores"
+    },
+    "labels": {
+        "Create EmailTemplate": "Crear Plantilla de Correo",
+        "Info": "Información",
+        "Available placeholders": "Marcadores disponibles"
+    },
+    "options": {
+        "status": {
+            "Active": "Activa",
+            "Inactive": "Inactiva"
+        }
+    },
+    "messages": {
+        "infoText": "Marcadores disponibles:\n\n{optOutUrl} &#8211; URL para cancelar la suscripción;\n\n{optOutLink} &#8211; una liga para cancelar la suscripción."
+    },
+    "tooltips": {
+        "oneOff": "Marque si va a utilizar esta plantilla sólo una vez. Por ejemplo: para Correo Masivo."
+    },
+    "presetFilters": {
+        "actual": "Actuales"
+    },
+    "placeholderTexts": {
+        "today": "Fecha de hoy",
+        "now": "Fecha y hora actual",
+        "currentYear": "Año actual",
+        "optOutUrl": "URL para cancelar la suscripción",
+        "optOutLink": "una liga para cancelar la suscripción"
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "labels": {
+        "Create Lead": "إنشاء فرصة",
+        "Create Contact": "إنشاء جهة اتصال",
+        "Add to Contact": "إضافة لقائمة المتصلين",
+        "Add to Lead": "أضف للفرصة",
+        "Create Task": "إنشاء مهمة",
+        "Create Case": "إنشاء تذكرة"
+    },
+    "fields": {
+        "tasks": "مهام"
+    }
+}

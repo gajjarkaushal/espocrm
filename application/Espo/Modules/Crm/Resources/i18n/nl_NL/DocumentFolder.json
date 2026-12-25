@@ -1,0 +1,10 @@
+{
+    "labels": {
+        "Create DocumentFolder": "Creëer Documentmap",
+        "Manage Categories": "Beheer mappen",
+        "Documents": "Documenten"
+    },
+    "links": {
+        "documents": "Documenten"
+    }
+}

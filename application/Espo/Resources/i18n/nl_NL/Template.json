@@ -1,0 +1,54 @@
+{
+    "fields": {
+        "name": "Naam",
+        "body": "Inhoud",
+        "entityType": "Type entiteit",
+        "header": "Koptekst",
+        "footer": "Voettekst",
+        "leftMargin": "Linkermarge",
+        "topMargin": "Bovenmarge",
+        "rightMargin": "Rechtermarge",
+        "bottomMargin": "Ondermarge",
+        "printFooter": "Print voettekst",
+        "printHeader": "Kop afdrukken",
+        "footerPosition": "Voettekstpositie",
+        "headerPosition": "Koptekstpositie",
+        "variables": "Beschikbare aanduidingen",
+        "pageOrientation": "Paginaoriëntatie",
+        "pageFormat": "Papierformaat",
+        "pageWidth": "Paginabreedte (mm)",
+        "pageHeight": "Paginahoogte (mm)",
+        "fontFace": "Lettertype",
+        "title": "Titel",
+        "style": "Stijl",
+        "status": "Status",
+        "filename": "Bestandsnaam"
+    },
+    "labels": {
+        "Create Template": "Creëer Sjabloon"
+    },
+    "options": {
+        "status": {
+            "Active": "Actief",
+            "Inactive": "Inactief"
+        },
+        "pageOrientation": {
+            "Portrait": "Staand",
+            "Landscape": "Liggend"
+        },
+        "pageFormat": {
+            "Custom": "Aangepast"
+        },
+        "placeholders": {
+            "pagebreak": "Pagina-einde",
+            "today": "Vandaag (date)",
+            "now": "Nu (datum-tijd)"
+        }
+    },
+    "tooltips": {
+        "body": "Raadpleeg de [documentatie](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nGebruik de codeweergave om de opmaak nauwkeurig te bewerken.\n\nExtra tagattributen:\n- `x-if`\n- `iterate`",
+        "filename": "Een optionele bestandsnaam. Entiteitsattributen kunnen worden gebruikt als plaatshouders.\n\nExtra plaatshouder:\n- `{{today}}`\n\nVoorbeeld:\n`Document_{{today}}_{{name}}`",
+        "footer": "Gebruik {pageNumber} om het paginanummer af te drukken.",
+        "variables": "Kopieer en plak de benodigde aanduiding naar koptekst, hoofdtekst of voettekst."
+    }
+}

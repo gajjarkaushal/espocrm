@@ -1,0 +1,67 @@
+{
+    "fields": {
+        "post": "Entrada",
+        "attachments": "Adjuntos",
+        "targetType": "Objetivo",
+        "teams": "Equipos",
+        "users": "Usuarios",
+        "portals": "Portales",
+        "type": "Tipo",
+        "isGlobal": "Es global",
+        "isInternal": "Es Interno (para usuarios internos)",
+        "isPinned": "Está fijado",
+        "related": "Relacionado",
+        "createdByGender": "Género del creador",
+        "data": "Datos",
+        "number": "Número"
+    },
+    "filters": {
+        "all": "Todos",
+        "posts": "Entradas",
+        "updates": "Actualizaciones",
+        "activity": "Actividad"
+    },
+    "options": {
+        "targetType": {
+            "self": "Sí mismo",
+            "users": "Usuarios",
+            "teams": "Equipos",
+            "all": "Todos los usuarios internos",
+            "portals": "Usuarios del portal"
+        },
+        "type": {
+            "Post": "Entrada",
+            "Create": "Crear",
+            "CreateRelated": "Crear relacionado",
+            "Update": "Actualizar",
+            "Status": "Estado",
+            "Assign": "Asignar",
+            "Relate": "Relacionar",
+            "Unrelate": "Desvincular",
+            "EmailReceived": "Correo recibido",
+            "EmailSent": "Correo enviado"
+        }
+    },
+    "labels": {
+        "View Posts": "Ver publicaciones",
+        "View Attachments": "Ver archivos adjuntos",
+        "View Activity": "Ver actividad",
+        "Pin": "Fijar",
+        "Unpin": "Desfijar",
+        "Pinned": "Fijado",
+        "Quote Reply": "Responder citando"
+    },
+    "messages": {
+        "writeMessage": "Escriba su mensaje aquí",
+        "pinnedMaxCountExceeded": "No se pueden anclar más notas. El número máximo permitido es {count}."
+    },
+    "links": {
+        "portals": "Portales",
+        "attachments": "Archivos adjuntos",
+        "superParent": "Super padre",
+        "related": "Relacionado"
+    },
+    "otherFields": {
+        "to": "A"
+    }
+}

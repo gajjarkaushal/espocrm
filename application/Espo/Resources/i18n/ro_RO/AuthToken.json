@@ -1,0 +1,23 @@
+{
+    "fields": {
+        "user": "Utilizator",
+        "ipAddress": "Adresă IP",
+        "lastAccess": "Data ultimei accesări",
+        "createdAt": "Data autentificării",
+        "isActive": "Activ",
+        "portal": "Portal"
+    },
+    "links": {
+        "actionHistoryRecords": "Istoric acțiuni"
+    },
+    "presetFilters": {
+        "active": "Active",
+        "inactive": "Inactive"
+    },
+    "labels": {
+        "Set Inactive": "Marchează ca inactiv"
+    },
+    "massActions": {
+        "setInactive": "Marchează ca inactiv"
+    }
+}

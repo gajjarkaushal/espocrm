@@ -1,0 +1,30 @@
+{
+    "fields": {
+        "user": "Потребител",
+        "action": "Действие",
+        "createdAt": "Дата",
+        "userType": "Тип потребител",
+        "target": "Цел",
+        "targetType": "Тип обект",
+        "authToken": "Токен за автентификация",
+        "ipAddress": "IP адрес",
+        "authLogRecord": "История на влизанията"
+    },
+    "links": {
+        "authToken": "Токен за автентификация",
+        "authLogRecord": "История на влизанията",
+        "user": "Потребител",
+        "target": "Цел"
+    },
+    "presetFilters": {
+        "onlyMy": "Само мои"
+    },
+    "options": {
+        "action": {
+            "read": "Прочете",
+            "update": "Редактира",
+            "delete": "Изтри",
+            "create": "Създаде"
+        }
+    }
+}

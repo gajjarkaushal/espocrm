@@ -1,0 +1,44 @@
+{
+    "fields": {
+        "name": "Nome",
+        "description": "Descrição",
+        "entryCount": "Quantidade de Registros",
+        "optedOutCount": "Quant. Desistentes",
+        "campaigns": "Campanhas",
+        "endDate": "Data final",
+        "targetLists": "Listas de Alvos",
+        "includingActionList": "Incluindo",
+        "excludingActionList": "Excluindo",
+        "targetStatus": "Status do Alvo",
+        "isOptedOut": "É Cancelado",
+        "sourceCampaign": "Campanha de origem",
+        "category": "Categoria"
+    },
+    "links": {
+        "accounts": "Contas",
+        "contacts": "Contatos",
+        "leads": "Leads",
+        "campaigns": "Campanhas",
+        "massEmails": "E-mails em Massa",
+        "category": "Categoria"
+    },
+    "options": {
+        "type": {
+            "Email": "E-mail",
+            "Web": "Web",
+            "Television": "Televisão",
+            "Radio": "Rádio",
+            "Newsletter": "Newsletter"
+        },
+        "targetStatus": {
+            "Opted Out": "Cancelado",
+            "Listed": "Listado"
+        }
+    },
+    "labels": {
+        "Create TargetList": "Criar Lista de Alvos",
+        "Opted Out": "Cancelado",
+        "Cancel Opt-Out": "Cancelar Cancelamento",
+        "Opt-Out": "Cancelar"
+    }
+}

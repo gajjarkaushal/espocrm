@@ -1,0 +1,59 @@
+{
+    "fields": {
+        "name": "Ad",
+        "number": "Numara",
+        "status": "Durum",
+        "account": "Hesap",
+        "contact": "Kişi",
+        "contacts": "Kişiler",
+        "priority": "Öncelik",
+        "type": "Tür",
+        "description": "Açıklama",
+        "inboundEmail": "Grup Eposta Hesabı",
+        "lead": "Potansiyel",
+        "attachments": "Ekler"
+    },
+    "links": {
+        "inboundEmail": "Grup Eposta Hesabı",
+        "account": "Hesap",
+        "contact": "İletişim (Birincil)",
+        "Contacts": "Kişiler",
+        "meetings": "Toplantılar",
+        "calls": "Aramalar",
+        "tasks": "Görevler",
+        "emails": "Epostalar",
+        "articles": "Bilgi Bankası Makaleleri",
+        "lead": "Potansiyel",
+        "attachments": "Ekler"
+    },
+    "options": {
+        "status": {
+            "New": "Yeni",
+            "Assigned": "Atanmış",
+            "Pending": "Beklemede",
+            "Closed": "Kapandı",
+            "Rejected": "Reddedildi",
+            "Duplicate": "Kopyala"
+        },
+        "priority": {
+            "Low": "Düşük",
+            "High": "Yüksek",
+            "Urgent": "Acil"
+        },
+        "type": {
+            "Question": "Soru",
+            "Incident": "Olay"
+        }
+    },
+    "labels": {
+        "Create Case": "Dosya Oluştur",
+        "Close": "Kapalı",
+        "Reject": "Reddedildi",
+        "Closed": "Kapalı",
+        "Rejected": "Reddedildi"
+    },
+    "presetFilters": {
+        "open": "Açık",
+        "closed": "Kapalı"
+    }
+}

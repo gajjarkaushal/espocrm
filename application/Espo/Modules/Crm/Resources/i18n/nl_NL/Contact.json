@@ -1,0 +1,57 @@
+{
+    "fields": {
+        "name": "Naam",
+        "emailAddress": "E-mail",
+        "title": "Relatietitel",
+        "account": "Relatie",
+        "accounts": "Relaties",
+        "phoneNumber": "Telefoon",
+        "accountType": "Relatietype",
+        "doNotCall": "Niet Bellen",
+        "address": "Adres",
+        "opportunityRole": "Kansrol",
+        "accountRole": "Titel",
+        "description": "Beschrijving",
+        "campaign": "Campagne",
+        "targetLists": "Doellijsten",
+        "targetList": "Doellijst",
+        "portalUser": "Portaalgebruiker",
+        "hasPortalUser": "Heeft portaaltoegang",
+        "originalLead": "Oorspronkelijke lead",
+        "acceptanceStatus": "Acceptatiestatus",
+        "accountIsInactive": "Relatie inactief",
+        "acceptanceStatusMeetings": "Acceptatiestatus (vergaderingen)",
+        "acceptanceStatusCalls": "Acceptatiestatus (oproepen)",
+        "originalEmail": "Originele e-mail"
+    },
+    "links": {
+        "opportunities": "Kansen",
+        "cases": "Tickets",
+        "targetLists": "Doellijsten",
+        "campaignLogRecords": "Campagnelog",
+        "campaign": "Campagne",
+        "account": "Relatie (Primair)",
+        "accounts": "Relaties",
+        "casesPrimary": "Tickets (Primair)",
+        "tasksPrimary": "Taken (uitgebreid)",
+        "opportunitiesPrimary": "Kansen (Primair)",
+        "portalUser": "Portaalgebruiker",
+        "originalLead": "Oorspronkelijke lead",
+        "documents": "Documenten"
+    },
+    "labels": {
+        "Create Contact": "Creëer Contact"
+    },
+    "options": {
+        "opportunityRole": {
+            "Decision Maker": "Beslisser",
+            "Evaluator": "Evaluator",
+            "Influencer": "Beïnvloeder"
+        }
+    },
+    "presetFilters": {
+        "portalUsers": "Portaalgebruikers",
+        "notPortalUsers": "Geen portaalgebruikers",
+        "accountActive": "Actieve relatie"
+    }
+}

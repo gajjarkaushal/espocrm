@@ -1,0 +1,13 @@
+{
+    "labels": {
+        "Create Lead": "Crear Referencia",
+        "Create Contact": "Crear Contacto",
+        "Add to Contact": "Agregar a Contactos",
+        "Add to Lead": "Agregar a Referencias",
+        "Create Task": "Crear Tarea",
+        "Create Case": "Crear Caso"
+    },
+    "fields": {
+        "tasks": "Tareas"
+    }
+}

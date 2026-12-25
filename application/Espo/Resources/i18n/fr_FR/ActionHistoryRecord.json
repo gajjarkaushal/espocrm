@@ -1,0 +1,14 @@
+{
+    "fields": {
+        "userType": "Type d'utilisateur",
+        "authLogRecord": "Enregistrement du journal d'authentification"
+    },
+    "links": {
+        "authLogRecord": "Enregistrement du journal d'authentification"
+    },
+    "options": {
+        "action": {
+            "update": "Mettre à jour"
+        }
+    }
+}

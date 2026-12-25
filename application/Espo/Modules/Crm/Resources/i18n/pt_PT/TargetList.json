@@ -1,0 +1,44 @@
+{
+    "fields": {
+        "name": "Nome",
+        "description": "Descrição",
+        "entryCount": "Contagem de entradas",
+        "optedOutCount": "Contagem de saída (opt-out)",
+        "campaigns": "Campanhas",
+        "endDate": "Data fim",
+        "targetLists": "Públicos Alvo",
+        "includingActionList": "Incluindo",
+        "excludingActionList": "Excluindo",
+        "targetStatus": "Estado ",
+        "isOptedOut": "Opted-out",
+        "sourceCampaign": "Campanha de origem",
+        "category": "Categoria"
+    },
+    "links": {
+        "accounts": "Contas",
+        "contacts": "Contactos",
+        "leads": "Leads",
+        "campaigns": "Campanhas",
+        "massEmails": "Emails em massa",
+        "category": "Categoria"
+    },
+    "options": {
+        "type": {
+            "Email": "Email",
+            "Web": "Web",
+            "Television": "Televisão",
+            "Radio": "Rádio",
+            "Newsletter": "Newsletter"
+        },
+        "targetStatus": {
+            "Opted Out": "Opted-out",
+            "Listed": "Listado"
+        }
+    },
+    "labels": {
+        "Create TargetList": "Criar Público Alvo",
+        "Opted Out": "Opted-out",
+        "Cancel Opt-Out": "Cancelar opt-out",
+        "Opt-Out": "Opt-out"
+    }
+}

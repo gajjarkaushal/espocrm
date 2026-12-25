@@ -1,0 +1,15 @@
+{
+    "fields": {
+        "exportPermission": "สิทธิ์ในการส่งออก",
+        "massUpdatePermission": "การอนุญาตการอัปเดตจำนวนมาก"
+    },
+    "links": {
+        "users": "ผู้ใช้"
+    },
+    "labels": {
+        "Access": "เข้าไป",
+        "Create PortalRole": "สร้างบทบาทพอร์ทัล",
+        "Scope Level": "ระดับขอบเขต",
+        "Field Level": "ระดับสนาม"
+    }
+}

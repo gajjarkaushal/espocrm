@@ -1,0 +1,46 @@
+{
+    "fields": {
+        "name": "Ім'я",
+        "body": "Тіло",
+        "entityType": "Тип сутності",
+        "header": "Заголовок",
+        "footer": "Нижній колонтитул",
+        "leftMargin": "Ліве поле",
+        "topMargin": "Верхнє поле",
+        "rightMargin": "Праве поле",
+        "bottomMargin": "Нижнє поле",
+        "printFooter": "Друкувати нижній колонтитул",
+        "printHeader": "Друкований заголовок",
+        "footerPosition": "Положення нижнього колонтитула",
+        "headerPosition": "Позиція заголовка",
+        "variables": "Наявні наповнювачі",
+        "pageOrientation": "Орієнтація сторінки",
+        "pageFormat": "Формат паперу",
+        "pageWidth": "Ширина сторінки (мм)",
+        "pageHeight": "Висота сторінки (мм)",
+        "fontFace": "Шрифт",
+        "title": "Заголовок",
+        "style": "Стиль"
+    },
+    "labels": {
+        "Create Template": "Створити шаблон"
+    },
+    "options": {
+        "pageOrientation": {
+            "Portrait": "Книжкова",
+            "Landscape": "Альбомна"
+        },
+        "pageFormat": {
+            "Custom": "Власний"
+        },
+        "placeholders": {
+            "pagebreak": "Розрив сторінки",
+            "today": "Сьогодні (дата)",
+            "now": "Зараз (дата-час)"
+        }
+    },
+    "tooltips": {
+        "footer": "Використати {pageNumber}, щоб надрукувати номер сторінки.",
+        "variables": "Копіювати-вставити потрібний наповнювач для заголовка, тіла або нижнього колонтитула."
+    }
+}

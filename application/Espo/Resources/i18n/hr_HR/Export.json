@@ -1,0 +1,11 @@
+{
+    "fields": {
+        "exportAllFields": "Izvoz svih polja",
+        "fieldList": "Lista Polja"
+    },
+    "options": {
+        "format": {
+            "xlsx": "XLSX (Excel),"
+        }
+    }
+}

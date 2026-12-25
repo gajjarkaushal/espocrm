@@ -1,0 +1,10 @@
+{
+    "fields": {
+        "acceptanceStatus": "Statut d'acceptation",
+        "acceptanceStatusMeetings": "Statut d'acceptation (Rendez-vous)",
+        "acceptanceStatusCalls": "Statut d'acceptation (Appels)"
+    },
+    "links": {
+        "targetLists": "Listes de cibles"
+    }
+}

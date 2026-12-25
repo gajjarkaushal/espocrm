@@ -1,0 +1,57 @@
+{
+    "fields": {
+        "name": "Nome",
+        "emailAddress": "E-mail",
+        "title": "Cargo na Conta",
+        "account": "Conta",
+        "accounts": "Contas",
+        "phoneNumber": "Telefone",
+        "accountType": "Tipo de Conta",
+        "doNotCall": "Não Ligar",
+        "address": "Endereço",
+        "opportunityRole": "Função na Oportunidade",
+        "accountRole": "Cargo",
+        "description": "Descrição",
+        "campaign": "Campanha",
+        "targetLists": "Listas de Alvos",
+        "targetList": "Lista de Alvos",
+        "portalUser": "Usuário do Portal",
+        "hasPortalUser": "Tem Usuário do Portal",
+        "originalLead": "Lead Original",
+        "acceptanceStatus": "Status de Aceitação",
+        "accountIsInactive": "Conta Inativa",
+        "acceptanceStatusMeetings": "Status de Aceitação (Reuniões)",
+        "acceptanceStatusCalls": "Status de Aceitação (Ligações)",
+        "originalEmail": "E-mail Original"
+    },
+    "links": {
+        "opportunities": "Oportunidades",
+        "cases": "Atendimentos",
+        "targetLists": "Listas de Alvos",
+        "campaignLogRecords": "Log das Campanhas",
+        "campaign": "Campanha",
+        "account": "Conta (Primária)",
+        "accounts": "Contas",
+        "casesPrimary": "Atendimentos (Primários)",
+        "tasksPrimary": "Tarefas (expandido)",
+        "opportunitiesPrimary": "Oportunidades (Primárias)",
+        "portalUser": "Usuário do Portal",
+        "originalLead": "Lead Original",
+        "documents": "Documentos"
+    },
+    "labels": {
+        "Create Contact": "Criar Contato"
+    },
+    "options": {
+        "opportunityRole": {
+            "Decision Maker": "Tomador de Decisão",
+            "Evaluator": "Avaliador",
+            "Influencer": "Influenciador"
+        }
+    },
+    "presetFilters": {
+        "portalUsers": "Usuários do Portal",
+        "notPortalUsers": "Não Usuários do Portal",
+        "accountActive": "Relação ativa"
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "fields": {
+        "name": "Naam",
+        "roles": "Rollen",
+        "layoutSet": "Lay-outset",
+        "workingTimeCalendar": "Werktijdkalender",
+        "positionList": "Positielijst",
+        "userRole": "Rol gebruiker"
+    },
+    "links": {
+        "users": "Gebruikers",
+        "notes": "Notities",
+        "roles": "Rollen",
+        "layoutSet": "Lay-outset",
+        "workingTimeCalendar": "Werktijdkalender",
+        "inboundEmails": "Groeps-e-mailaccounts",
+        "groupEmailFolders": "Groeps-e-mailmappen"
+    },
+    "tooltips": {
+        "workingTimeCalendar": "Een kalender wordt toegepast op gebruikers die deze groep als standaardgroep hebben ingesteld.",
+        "layoutSet": "Biedt de mogelijkheid om lay-outs te hebben die verschillen van de standaard lay-outs. Lay-outset zal worden toegepast op gebruikers die deze groep als standaardgroep hebben ingesteld.",
+        "roles": "Alle gebruikers van deze groep krijgen de rechten uit de geselecteerde rollen.",
+        "positionList": "Beschikbare posities in deze groep. Zoals Verkoop, Manager ed."
+    },
+    "labels": {
+        "Create Team": "Creëer Groep"
+    }
+}

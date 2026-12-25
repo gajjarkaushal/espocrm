@@ -1,0 +1,10 @@
+{
+    "fields": {
+        "acceptanceStatus": "Akceptačný stav",
+        "acceptanceStatusMeetings": "Akceptačný stav (Stretnutia)",
+        "acceptanceStatusCalls": "Akceptačný stav (Hovory)"
+    },
+    "links": {
+        "targetLists": "Zoznamy cieľov"
+    }
+}

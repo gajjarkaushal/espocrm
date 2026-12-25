@@ -1,0 +1,73 @@
+{
+    "labels": {
+        "Converted To": "Convertido a",
+        "Create Lead": "Crear posible cliente",
+        "Convert": "Convertir",
+        "convert": "convertir"
+    },
+    "fields": {
+        "name": "Nombre",
+        "emailAddress": "Correo",
+        "title": "Título",
+        "website": "Sitio web",
+        "phoneNumber": "Teléfono",
+        "accountName": "Nombre de la cuenta",
+        "doNotCall": "No llamar",
+        "address": "Dirección",
+        "status": "Estado",
+        "source": "Toma de contacto",
+        "opportunityAmount": "Importe de la oportunidad",
+        "opportunityAmountConverted": "Importe de la oportunidad (convertido)",
+        "description": "Descripción",
+        "createdAccount": "Cuenta",
+        "createdContact": "Contacto",
+        "createdOpportunity": "Oportunidad",
+        "convertedAt": "Convertido en",
+        "campaign": "Campaña",
+        "targetLists": "Listas de objetivos",
+        "targetList": "Lista de objetivos",
+        "industry": "Industria",
+        "acceptanceStatus": "Estado de aceptación",
+        "opportunityAmountCurrency": "Moneda del importe de la oportunidad",
+        "acceptanceStatusMeetings": "Estado de aceptación (Reuniones)",
+        "acceptanceStatusCalls": "Estado de aceptación (Llamadas)",
+        "originalEmail": "Correo original",
+        "pipeline": "Pipeline"
+    },
+    "links": {
+        "targetLists": "Lista de objetivos",
+        "campaignLogRecords": "Registros de la campaña",
+        "campaign": "Campaña",
+        "createdAccount": "Cuenta",
+        "createdContact": "Contacto",
+        "createdOpportunity": "Oportunidad",
+        "cases": "Tickets",
+        "documents": "Documentos",
+        "pipeline": "Pipeline"
+    },
+    "options": {
+        "status": {
+            "New": "Nuevo",
+            "Assigned": "Asignado",
+            "In Process": "En proceso",
+            "Converted": "Convertidos",
+            "Recycled": "Reciclado",
+            "Dead": "Muerto"
+        },
+        "source": {
+            "Call": "Llamada",
+            "Email": "Correo",
+            "Existing Customer": "Cliente Existente",
+            "Partner": "Socio",
+            "Public Relations": "Relaciones Públicas",
+            "Web Site": "Sitio web",
+            "Campaign": "Campaña",
+            "Other": "Otro"
+        }
+    },
+    "presetFilters": {
+        "active": "Activo",
+        "actual": "Abiertos",
+        "converted": "Convertidos"
+    }
+}

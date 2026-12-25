@@ -1,0 +1,44 @@
+{
+    "fields": {
+        "action": "Ação",
+        "actionDate": "Data",
+        "data": "Dados",
+        "campaign": "Campanha",
+        "parent": "Alvo",
+        "object": "Objeto",
+        "application": "Aplicação",
+        "queueItem": "Item da fila",
+        "stringData": "Dados String",
+        "stringAdditionalData": "Dados Adicionais String",
+        "isTest": "É Teste"
+    },
+    "links": {
+        "queueItem": "Item da fila",
+        "parent": "Relação",
+        "object": "Objeto",
+        "campaign": "Campanha"
+    },
+    "options": {
+        "action": {
+            "Sent": "Enviado",
+            "Opened": "Aberto",
+            "Opted Out": "Cancelado",
+            "Bounced": "Devolvido",
+            "Clicked": "Clicado",
+            "Lead Created": "Lead Criado",
+            "Opted In": "Inscrito"
+        }
+    },
+    "labels": {
+        "All": "Tudo"
+    },
+    "presetFilters": {
+        "sent": "Enviado",
+        "opened": "Aberto",
+        "optedOut": "Cancelado",
+        "optedIn": "Inscrito",
+        "bounced": "Devolvido",
+        "clicked": "Clicado",
+        "leadCreated": "Lead criado"
+    }
+}

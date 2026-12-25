@@ -1,0 +1,13 @@
+{
+    "labels": {
+        "Create Lead": "Creëer Lead",
+        "Create Contact": "Creëer Contact",
+        "Add to Contact": "Toevoegen aan contact",
+        "Add to Lead": "Toevoegen aan lead",
+        "Create Task": "Creëer Taak",
+        "Create Case": "Creëer Ticket"
+    },
+    "fields": {
+        "tasks": "Taken"
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "labels": {
+        "Connect": "Σύνδεση",
+        "Disconnect": "Αποσύνδεση",
+        "Disconnected": "Αποσυνδεδεμένο",
+        "Connected": "Συνδέθηκε"
+    }
+}

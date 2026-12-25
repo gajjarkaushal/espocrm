@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "url": "URL",
+        "action": "Akcja",
+        "urlToUse": "Kod do wstawienia zamiast URL",
+        "message": "Wiadomość",
+        "campaign": "Kampania"
+    },
+    "links": {
+        "campaign": "Kampania"
+    },
+    "labels": {
+        "Create CampaignTrackingUrl": "Utwórz adres śledzenia"
+    },
+    "options": {
+        "action": {
+            "Redirect": "Przekierowanie",
+            "Show Message": "Wyświetl wiadomość"
+        }
+    },
+    "tooltips": {
+        "url": "Odbiorca zostanie przekierowany do tej lokalizacji po kliknięciu linku.",
+        "message": "Wiadomość zostanie wyświetlona odbiorcy po kliknięciu linku. Markdown jest obsługiwany."
+    }
+}

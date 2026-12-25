@@ -1,0 +1,10 @@
+{
+    "fields": {
+        "acceptanceStatus": "Akcepta statuss",
+        "acceptanceStatusMeetings": "Akcepta statuss (tikšanās)",
+        "acceptanceStatusCalls": "Akcepta statuss (zvani)"
+    },
+    "links": {
+        "targetLists": "Mērķa adresātu saraksts"
+    }
+}

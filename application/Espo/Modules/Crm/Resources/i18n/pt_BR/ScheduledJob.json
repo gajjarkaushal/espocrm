@@ -1,0 +1,8 @@
+{
+    "options": {
+        "job": {
+            "ProcessMassEmail": "Enviar E-mails em Massa",
+            "ControlKnowledgeBaseArticleStatus": "Controlar Status dos Artigos da Base de Conhecimento"
+        }
+    }
+}

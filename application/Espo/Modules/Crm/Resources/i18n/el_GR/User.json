@@ -1,0 +1,10 @@
+{
+    "fields": {
+        "acceptanceStatus": "Κατάσταση αποδοχής",
+        "acceptanceStatusMeetings": "Κατάσταση Αποδοχής (Meetings)",
+        "acceptanceStatusCalls": "Κατάσταση αποδοχής (κλήσεις)"
+    },
+    "links": {
+        "targetLists": "Λίστες στόχων"
+    }
+}

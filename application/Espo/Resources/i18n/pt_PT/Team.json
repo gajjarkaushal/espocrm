@@ -1,0 +1,31 @@
+{
+    "fields": {
+        "name": "Nome",
+        "roles": "Cargos",
+        "layoutSet": "Conjunto de layouts",
+        "workingTimeCalendar": "Calendário de horário de trabalho",
+        "positionList": "Lista de posições",
+        "userRole": "Função do utilizador"
+    },
+    "links": {
+        "users": "Utilizadores",
+        "notes": "Notas",
+        "roles": "Cargos",
+        "layoutSet": "Conjunto de layouts",
+        "workingTimeCalendar": "Calendário de horário de trabalho",
+        "inboundEmails": "Contas de email do grupo",
+        "groupEmailFolders": "Pastas de email de grupo"
+    },
+    "tooltips": {
+        "workingTimeCalendar": "Um calendário será aplicado aos utilizadores que têm esta equipa como equipa padrão.",
+        "layoutSet": "Oferece a possiblidade de ter layouts que diferem dos layouts padrões. Um conjunto de layouts será aplicado para utilizadores que têm esta equipa como equipa padrão.",
+        "roles": "Funções de acesso. Os utilizadores dessa equipe obtêm o nível de controlo de acesso das funções selecionadas.",
+        "positionList": "Posições disponíveis nesta equipa. Por exemplo. Vendedor, Gerente"
+    },
+    "labels": {
+        "Create Team": "Criar equipa"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Não é possível remover a equipa, pois tem utilizadores."
+    }
+}

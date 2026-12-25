@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "acceptanceStatus": "Kabul Durumu",
+        "acceptanceStatusCalls": "Kabul Durumu (Aramalar)"
+    },
+    "links": {
+        "targetLists": "Hedef Listeler"
+    }
+}

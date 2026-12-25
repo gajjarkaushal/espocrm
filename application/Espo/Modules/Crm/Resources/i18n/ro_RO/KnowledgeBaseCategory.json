@@ -1,0 +1,10 @@
+{
+    "labels": {
+        "Create KnowledgeBaseCategory": "Creează categorie",
+        "Manage Categories": "Gestionează categoriile",
+        "Articles": "Articole"
+    },
+    "links": {
+        "articles": "Articole"
+    }
+}

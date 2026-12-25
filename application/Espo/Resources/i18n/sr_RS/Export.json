@@ -1,0 +1,12 @@
+{
+    "fields": {
+        "exportAllFields": "Izvesti sva polja",
+        "fieldList": "Polje lista"
+    },
+    "options": {
+        "format": {
+            "csv": "CSV datoteke",
+            "xlsx": "XLSX (Excel),"
+        }
+    }
+}

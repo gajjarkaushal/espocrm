@@ -1,0 +1,30 @@
+{
+    "fields": {
+        "user": "Usuario",
+        "action": "Acción",
+        "createdAt": "Fecha",
+        "userType": "Tipo de usuario",
+        "target": "Objetivo",
+        "targetType": "Tipo de objetivo",
+        "authToken": "Clave de Autorización",
+        "ipAddress": "Dirección IP",
+        "authLogRecord": "Registro en Hist. de Aut."
+    },
+    "links": {
+        "authToken": "Clave de Autorización",
+        "authLogRecord": "Registro en Hist. de Aut.",
+        "user": "Usuario",
+        "target": "Objetivo"
+    },
+    "presetFilters": {
+        "onlyMy": "Sólo míos"
+    },
+    "options": {
+        "action": {
+            "read": "Leer",
+            "update": "Actualizar",
+            "delete": "Borrar",
+            "create": "Crear"
+        }
+    }
+}

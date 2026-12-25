@@ -1,0 +1,44 @@
+{
+    "fields": {
+        "action": "Acción",
+        "actionDate": "Fecha",
+        "data": "Datos",
+        "campaign": "Campaña",
+        "parent": "Interés",
+        "object": "Objeto",
+        "application": "Aplicación",
+        "queueItem": "Elemento de la Cola",
+        "stringData": "Datos Alfanuméricos",
+        "stringAdditionalData": "Datos Alfanuméricos Adicionales",
+        "isTest": "Es una prueba"
+    },
+    "links": {
+        "queueItem": "Elemento de la Cola",
+        "parent": "Padre",
+        "object": "Objeto",
+        "campaign": "Campaña"
+    },
+    "options": {
+        "action": {
+            "Sent": "Enviado",
+            "Opened": "Abierto",
+            "Opted Out": "Excluido",
+            "Bounced": "Rebotados",
+            "Clicked": "Cliqueado",
+            "Lead Created": "Referencia Creada",
+            "Opted In": "Opt-In aceptado"
+        }
+    },
+    "labels": {
+        "All": "Todos"
+    },
+    "presetFilters": {
+        "sent": "Enviado",
+        "opened": "Abierto",
+        "optedOut": "Excluido",
+        "optedIn": "Opt-In aceptado",
+        "bounced": "Rebotados",
+        "clicked": "Cliqueado",
+        "leadCreated": "Referencia Creada"
+    }
+}

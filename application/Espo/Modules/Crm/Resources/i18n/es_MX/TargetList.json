@@ -1,0 +1,44 @@
+{
+    "fields": {
+        "name": "Nombre",
+        "description": "Descripción",
+        "entryCount": "Contador de entradas",
+        "optedOutCount": "Contador de Exclusiones",
+        "campaigns": "Campañas",
+        "endDate": "Fecha de Fin",
+        "targetLists": "Listas de Intereses",
+        "includingActionList": "Incluyendo",
+        "excludingActionList": "Excluyendo",
+        "targetStatus": "Estatus del Interés",
+        "isOptedOut": "Se ha Excluido",
+        "sourceCampaign": "Campaña de origen",
+        "category": "Categoría"
+    },
+    "links": {
+        "accounts": "Cuentas",
+        "contacts": "Contactos",
+        "leads": "Referencias",
+        "campaigns": "Campañas",
+        "massEmails": "Correos Masivos",
+        "category": "Categoría"
+    },
+    "options": {
+        "type": {
+            "Email": "Correo electrónico",
+            "Web": "Web",
+            "Television": "Televisión",
+            "Radio": "Radio",
+            "Newsletter": "Boletín"
+        },
+        "targetStatus": {
+            "Opted Out": "Excluido",
+            "Listed": "Listado"
+        }
+    },
+    "labels": {
+        "Create TargetList": "Crear lista de Intereses",
+        "Opted Out": "Excluido",
+        "Cancel Opt-Out": "Cancelar Exclusión",
+        "Opt-Out": "Excluir"
+    }
+}

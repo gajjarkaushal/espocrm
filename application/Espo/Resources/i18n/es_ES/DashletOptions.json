@@ -1,0 +1,49 @@
+{
+    "fields": {
+        "title": "Título",
+        "dateFrom": "Fecha desde",
+        "dateTo": "Fecha hasta",
+        "autorefreshInterval": "Actualizar cada:",
+        "displayRecords": "Mostrar Registros",
+        "isDoubleHeight": "Altura 2x",
+        "mode": "Modo",
+        "enabledScopeList": "Qué mostrar",
+        "users": "Usuarios",
+        "entityType": "Tipo de entidad",
+        "primaryFilter": "Filtro principal",
+        "boolFilterList": "Filtros adicionales",
+        "sortBy": "Ordenar por",
+        "sortDirection": "Dirección del orden",
+        "expandedLayout": "Diseño",
+        "skipOwn": "No mostrar registros propios",
+        "url": "URL",
+        "dateFilter": "Filtro de fecha",
+        "text": "Texto",
+        "folder": "Carpeta",
+        "includeShared": "Incluir compartido"
+    },
+    "options": {
+        "mode": {
+            "agendaWeek": "Semana (agenda)",
+            "basicWeek": "Semana",
+            "month": "Mes",
+            "basicDay": "Día",
+            "agendaDay": "Día (agenda)",
+            "timeline": "Línea de tiempo"
+        },
+        "sortDirection": {
+            "asc": "Ascendente",
+            "desc": "Descendente"
+        }
+    },
+    "messages": {
+        "selectEntityType": "Seleccione el tipo de entidad en las opciones de la caja."
+    },
+    "tooltips": {
+        "skipOwn": "Las acciones realizadas por su cuenta de usuario no se mostrarán."
+    },
+    "otherFields": {
+        "soft": "Color suave",
+        "small": "Fuente pequeña"
+    }
+}

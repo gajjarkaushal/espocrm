@@ -1,0 +1,8 @@
+{
+    "labels": {
+        "Connect": "إتصال",
+        "Disconnect": "قطع الاتصال",
+        "Disconnected": "انقطع الاتصال",
+        "Connected": "متصل"
+    }
+}

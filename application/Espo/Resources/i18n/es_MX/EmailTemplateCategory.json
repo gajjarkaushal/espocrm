@@ -1,0 +1,14 @@
+{
+    "labels": {
+        "Create EmailTemplateCategory": "Crear Categoría",
+        "Manage Categories": "Administrar Categorías",
+        "EmailTemplates": "Plantillas de Correo"
+    },
+    "fields": {
+        "order": "Orden",
+        "childList": "Lista de Hijos"
+    },
+    "links": {
+        "emailTemplates": "Plantillas de Correo"
+    }
+}

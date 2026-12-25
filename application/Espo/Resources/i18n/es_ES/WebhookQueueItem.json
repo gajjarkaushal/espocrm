@@ -1,0 +1,22 @@
+{
+    "fields": {
+        "event": "Evento",
+        "webhook": "Webhook",
+        "target": "Objetivo",
+        "data": "Datos",
+        "status": "Estado",
+        "processedAt": "Procesado en",
+        "attempts": "Intentos",
+        "processAt": "Procesar el"
+    },
+    "links": {
+        "webhook": "Webhook"
+    },
+    "options": {
+        "status": {
+            "Pending": "Pendiente",
+            "Success": "Éxito",
+            "Failed": "Fallido"
+        }
+    }
+}

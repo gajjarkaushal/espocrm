@@ -1,0 +1,44 @@
+{
+    "fields": {
+        "name": "Nume",
+        "description": "Descriere",
+        "entryCount": "Număr de intrări",
+        "optedOutCount": "Număr de dezabonați",
+        "campaigns": "Campanii",
+        "endDate": "Data de încheiere",
+        "targetLists": "Liste de ținte",
+        "includingActionList": "Include",
+        "excludingActionList": "Exclude",
+        "targetStatus": "Starea țintei",
+        "isOptedOut": "Dezabonat",
+        "sourceCampaign": "Campanie sursă",
+        "category": "Categorie"
+    },
+    "links": {
+        "accounts": "Conturi",
+        "contacts": "Contacte",
+        "leads": "Leaduri",
+        "campaigns": "Campanii",
+        "massEmails": "Emailuri în masă",
+        "category": "Categorie"
+    },
+    "options": {
+        "type": {
+            "Email": "Email",
+            "Web": "Web",
+            "Television": "Televiziune",
+            "Radio": "Radio",
+            "Newsletter": "Buletin informativ"
+        },
+        "targetStatus": {
+            "Opted Out": "Dezabonat",
+            "Listed": "În listă"
+        }
+    },
+    "labels": {
+        "Create TargetList": "Creează listă de ținte",
+        "Opted Out": "Dezabonat",
+        "Cancel Opt-Out": "Anulează dezabonarea",
+        "Opt-Out": "Dezabonează"
+    }
+}

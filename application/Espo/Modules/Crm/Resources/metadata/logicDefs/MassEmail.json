@@ -1,0 +1,70 @@
+{
+    "fields": {
+        "status": {
+            "readOnlySaved": {
+                "conditionGroup": [
+                    {
+                        "type": "and",
+                        "value": [
+                            {
+                                "type": "or",
+                                "value": [
+                                    {
+                                        "type": "equals",
+                                        "attribute": "status",
+                                        "value": "Complete"
+                                    },
+                                    {
+                                        "type": "equals",
+                                        "attribute": "status",
+                                        "value": "Failed"
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "isNotEmpty",
+                                "attribute": "id"
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    },
+    "options": {
+        "status": [
+            {
+                "optionList": [
+                    "Draft",
+                    "Pending"
+                ],
+                "conditionGroup": [
+                    {
+                        "type": "in",
+                        "attribute": "status",
+                        "value": [
+                            "Draft",
+                            "Pending"
+                        ]
+                    }
+                ]
+            },
+            {
+                "optionList": [
+                    "In Process",
+                    "Paused"
+                ],
+                "conditionGroup": [
+                    {
+                        "type": "in",
+                        "attribute": "status",
+                        "value": [
+                            "In Process",
+                            "Paused"
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

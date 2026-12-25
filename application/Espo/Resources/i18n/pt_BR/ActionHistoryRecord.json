@@ -1,0 +1,30 @@
+{
+    "fields": {
+        "user": "Usuário",
+        "action": "Ação",
+        "createdAt": "Data",
+        "userType": "Tipo de Usuário",
+        "target": "Alvo",
+        "targetType": "Tipo de Alvo",
+        "authToken": "Token de Autenticação",
+        "ipAddress": "Endereço IP",
+        "authLogRecord": "Registro de Log de Autenticação"
+    },
+    "links": {
+        "authToken": "Token de Autenticação",
+        "authLogRecord": "Registro de Log de Autenticação",
+        "user": "Usuário",
+        "target": "Alvo"
+    },
+    "presetFilters": {
+        "onlyMy": "Apenas Meus"
+    },
+    "options": {
+        "action": {
+            "read": "Ler",
+            "update": "Atualizar",
+            "delete": "Excluir",
+            "create": "Criar"
+        }
+    }
+}

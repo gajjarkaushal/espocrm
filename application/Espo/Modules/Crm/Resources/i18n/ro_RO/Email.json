@@ -1,0 +1,13 @@
+{
+    "labels": {
+        "Create Lead": "Creează lead",
+        "Create Contact": "Creează contact",
+        "Add to Contact": "Adaugă la contact",
+        "Add to Lead": "Adaugă la lead",
+        "Create Task": "Creează sarcină",
+        "Create Case": "Creează caz"
+    },
+    "fields": {
+        "tasks": "Sarcini"
+    }
+}

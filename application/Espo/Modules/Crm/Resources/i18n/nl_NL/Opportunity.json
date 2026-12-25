@@ -1,0 +1,53 @@
+{
+    "fields": {
+        "name": "Naam",
+        "account": "Relatie",
+        "stage": "Fase",
+        "amount": "Bedrag",
+        "probability": "Scoringskans, %",
+        "leadSource": "Leadbron",
+        "doNotCall": "Niet Bellen",
+        "closeDate": "Datum gesloten",
+        "contacts": "Contacten",
+        "contact": "Contact (Primair)",
+        "description": "Beschrijving",
+        "amountConverted": "Bedrag (geconverteerd)",
+        "amountWeightedConverted": "Gewogen bedrag",
+        "campaign": "Campagne",
+        "originalLead": "Oorspronkelijke lead",
+        "amountCurrency": "Bedragvaluta",
+        "contactRole": "Contactrol",
+        "lastStage": "Laatste fase"
+    },
+    "links": {
+        "contacts": "Contacten",
+        "contact": "Contact (Primair)",
+        "documents": "Documenten",
+        "campaign": "Campagne",
+        "originalLead": "Oorspronkelijke lead"
+    },
+    "options": {
+        "stage": {
+            "Prospecting": "Prospectie",
+            "Qualification": "Kwalificatie",
+            "Proposal": "Voorstel",
+            "Negotiation": "Onderhandeling",
+            "Needs Analysis": "Analyse behoefte",
+            "Value Proposition": "Waardevoorstel",
+            "Id. Decision Makers": "Id. Beslissers",
+            "Perception Analysis": "Perceptieanalyse",
+            "Proposal/Price Quote": "Voorstel/Offerte",
+            "Negotiation/Review": "Onderhandeling/Beoordeling",
+            "Closed Won": "Gesloten gewonnen",
+            "Closed Lost": "Gesloten verloren"
+        }
+    },
+    "labels": {
+        "Create Opportunity": "Creëer Kans"
+    },
+    "presetFilters": {
+        "open": "Open",
+        "won": "Gewonnen",
+        "lost": "Verloren"
+    }
+}

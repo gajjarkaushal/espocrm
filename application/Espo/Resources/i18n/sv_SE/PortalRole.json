@@ -1,0 +1,15 @@
+{
+    "fields": {
+        "exportPermission": "Exportera behörigheter",
+        "massUpdatePermission": "Massuppdatera behörigheter"
+    },
+    "links": {
+        "users": "Användare"
+    },
+    "labels": {
+        "Access": "Åtkomst",
+        "Create PortalRole": "Skapa portalroll",
+        "Scope Level": "Omfattningsnivå",
+        "Field Level": "Fältnivå"
+    }
+}

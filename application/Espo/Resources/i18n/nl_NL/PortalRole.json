@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "exportPermission": "Exportrechten",
+        "massUpdatePermission": "Rechten voor massale update",
+        "data": "Gegevens",
+        "fieldData": "Veldgegevens"
+    },
+    "links": {
+        "users": "Gebruikers"
+    },
+    "labels": {
+        "Access": "Toegang",
+        "Create PortalRole": "Creëer Portaalrol",
+        "Scope Level": "Toepassingsniveau",
+        "Field Level": "Veldniveau"
+    }
+}

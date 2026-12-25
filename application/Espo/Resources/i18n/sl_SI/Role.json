@@ -1,0 +1,55 @@
+{
+    "fields": {
+        "name": "Ime",
+        "roles": "Vloge",
+        "assignmentPermission": "Dovoljenje za dodelitev",
+        "userPermission": "Uporabniško dovoljenje",
+        "portalPermission": "Dovoljenje za portal",
+        "groupEmailAccountPermission": "Dovoljenje za skupinski e-poštni račun",
+        "exportPermission": "Izvozno dovoljenje",
+        "dataPrivacyPermission": "Dovoljenje za zasebnost podatkov",
+        "massUpdatePermission": "Dovoljenje za množično posodabljanje",
+        "followerManagementPermission": "Dovoljenje za upravljanje sledilcev"
+    },
+    "links": {
+        "users": "Uporabniki",
+        "teams": "Ekipe"
+    },
+    "labels": {
+        "Access": "Dostop",
+        "Create Role": "Ustvari vlogo",
+        "Scope Level": "Raven obsega",
+        "Field Level": "Raven polja"
+    },
+    "options": {
+        "accessList": {
+            "not-set": "ni nastavljeno",
+            "enabled": "omogočeno",
+            "disabled": "onemogočeno"
+        },
+        "levelList": {
+            "all": "vse",
+            "team": "ekipa",
+            "account": "račun",
+            "contact": "stik",
+            "own": "lasten",
+            "no": "št",
+            "yes": "ja",
+            "not-set": "ni nastavljeno"
+        }
+    },
+    "actions": {
+        "read": "Preberi",
+        "edit": "Uredi",
+        "delete": "Izbriši",
+        "stream": "Tok",
+        "create": "Ustvari"
+    },
+    "messages": {
+        "changesAfterClearCache": "Vse spremembe v nadzoru dostopa bodo uporabljene po čiščenju predpomnilnika."
+    },
+    "tooltips": {
+        "dataPrivacyPermission": "Omogoča ogled in brisanje osebnih podatkov.",
+        "followerManagementPermission": "Omogoča upravljanje sledilcev določenih zapisov."
+    }
+}

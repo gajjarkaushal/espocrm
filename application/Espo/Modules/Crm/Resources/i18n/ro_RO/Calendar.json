@@ -1,0 +1,23 @@
+{
+    "modes": {
+        "month": "Lună",
+        "week": "Săptămână",
+        "agendaWeek": "Săptămână",
+        "day": "Zi",
+        "agendaDay": "Zi",
+        "timeline": "Cronologie"
+    },
+    "labels": {
+        "Today": "Astăzi",
+        "Create": "Creează",
+        "Shared": "Partajat",
+        "Add User": "Adaugă utilizator",
+        "current": "curent",
+        "time": "ora",
+        "User List": "Listă de utilizatori",
+        "View Calendar": "Vezi calendarul",
+        "Create Shared View": "Creează vizualizare partajată",
+        "Edit Shared View": "Editează vizualizarea partajată",
+        "Shared Mode Options": "Opțiuni pentru modul partajat"
+    }
+}
