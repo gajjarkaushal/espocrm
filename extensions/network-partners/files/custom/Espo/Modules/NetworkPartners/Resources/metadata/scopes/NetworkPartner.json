@@ -1,0 +1,19 @@
+{
+    "entity": true,
+    "layouts": true,
+    "tab": true,
+    "acl": true,
+    "module": "NetworkPartners",
+    "type": "Person",
+    "customizable": true,
+    "stream": true,
+    "importable": true,
+    "notifications": true,
+    "object": true,
+    "statusField": "status",
+    "hasPersonalData": true,
+    "duplicateCheckFieldList": [
+        "name",
+        "emailAddress"
+    ]
+}

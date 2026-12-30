@@ -1,0 +1,74 @@
+[
+    {
+        "rows": [
+            [
+                {
+                    "name": "name"
+                },
+                {
+                    "name": "companyName"
+                }
+            ],
+            [
+                {
+                    "name": "emailAddress"
+                },
+                {
+                    "name": "phoneNumber"
+                }
+            ],
+            [
+                {
+                    "name": "status"
+                },
+                {
+                    "name": "website"
+                }
+            ],
+            [
+                {
+                    "name": "groups",
+                    "fullWidth": true
+                }
+            ]
+        ]
+    },
+    {
+        "label": "Application",
+        "rows": [
+            [
+                {
+                    "name": "services",
+                    "fullWidth": true
+                }
+            ],
+            [
+                {
+                    "name": "typicalClients"
+                },
+                {
+                    "name": "regions"
+                }
+            ]
+        ]
+    },
+    {
+        "label": "Notes",
+        "rows": [
+            [
+                {
+                    "name": "description",
+                    "fullWidth": true
+                }
+            ],
+            [
+                {
+                    "name": "source"
+                },
+                {
+                    "name": "applicationDetails"
+                }
+            ]
+        ]
+    }
+]

@@ -1,0 +1,36 @@
+[
+    {
+        "rows": [
+            [
+                {
+                    "name": "name"
+                },
+                {
+                    "name": "companyName"
+                }
+            ],
+            [
+                {
+                    "name": "status"
+                },
+                {
+                    "name": "groups"
+                }
+            ],
+            [
+                {
+                    "name": "emailAddress"
+                },
+                {
+                    "name": "phoneNumber"
+                }
+            ],
+            [
+                {
+                    "name": "services",
+                    "fullWidth": true
+                }
+            ]
+        ]
+    }
+]

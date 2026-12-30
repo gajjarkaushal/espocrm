@@ -1,0 +1,15 @@
+[
+    "groups",
+    "status",
+    "companyName",
+    "emailAddress",
+    "phoneNumber",
+    "regions",
+    "services",
+    "typicalClients",
+    "source",
+    "assignedUser",
+    "teams",
+    "createdAt",
+    "modifiedAt"
+]

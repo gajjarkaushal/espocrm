@@ -1,0 +1,13 @@
+{
+    "name": "Referval Network Partners",
+    "version": "1.0.0",
+    "acceptableVersions": [
+        ">=10.1.0"
+    ],
+    "php": [
+        ">=8.4"
+    ],
+    "releaseDate": "2026-12-30",
+    "author": "Referval",
+    "description": "Network Partners section: applications to join the Referval network, with a status and groups."
+}

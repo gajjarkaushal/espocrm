@@ -1,0 +1,8 @@
+{
+    "primaryFilterClassNameMap": {
+        "new": "Espo\\Modules\\NetworkPartners\\Classes\\Select\\PrimaryFilters\\NewApplications",
+        "reviewing": "Espo\\Modules\\NetworkPartners\\Classes\\Select\\PrimaryFilters\\Reviewing",
+        "approved": "Espo\\Modules\\NetworkPartners\\Classes\\Select\\PrimaryFilters\\Approved",
+        "declined": "Espo\\Modules\\NetworkPartners\\Classes\\Select\\PrimaryFilters\\Declined"
+    }
+}

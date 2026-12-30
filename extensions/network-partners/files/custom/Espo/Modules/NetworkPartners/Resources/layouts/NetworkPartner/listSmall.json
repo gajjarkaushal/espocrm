@@ -1,0 +1,13 @@
+[
+    {
+        "name": "name",
+        "link": true
+    },
+    {
+        "name": "companyName"
+    },
+    {
+        "name": "status",
+        "width": 22
+    }
+]

@@ -1,0 +1,44 @@
+{
+    "labels": {
+        "Create NetworkPartner": "Add Network Partner",
+        "Application": "Application",
+        "Notes": "Notes"
+    },
+    "fields": {
+        "status": "Status",
+        "groups": "Groups",
+        "companyName": "Company",
+        "website": "Website",
+        "services": "Services",
+        "typicalClients": "Typical Clients",
+        "regions": "Regions Covered",
+        "source": "Source",
+        "applicationDetails": "Where They Came From",
+        "description": "Notes"
+    },
+    "links": {
+        "meetings": "Meetings",
+        "calls": "Calls",
+        "tasks": "Tasks"
+    },
+    "options": {
+        "status": {
+            "New": "New",
+            "Reviewing": "Reviewing",
+            "Approved": "Approved",
+            "Declined": "Declined"
+        },
+        "source": {
+            "Website": "Website",
+            "Added by hand": "Added by hand",
+            "Imported": "Imported"
+        }
+    },
+    "presetFilters": {
+        "new": "New",
+        "reviewing": "Reviewing",
+        "approved": "Approved",
+        "declined": "Declined"
+    },
+    "tooltips": {}
+}

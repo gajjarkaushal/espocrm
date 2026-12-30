@@ -1,0 +1,13 @@
+[
+    {
+        "name": "name",
+        "link": true,
+        "isLarge": true
+    },
+    {
+        "name": "companyName"
+    },
+    {
+        "name": "groups"
+    }
+]
